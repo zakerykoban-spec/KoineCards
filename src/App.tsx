@@ -92,8 +92,8 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
           )}
           <div className="phraseStack">
             {section.rows.map((row) => (
-              <div className="phraseRow" key={row.id}>
-                <span className="phraseRow__icon"><PixelIcon icon={row.iconKey} size={20} /></span>
+              <div className={`phraseRow ${row.iconKey === "object" ? "phraseRow--withoutIcon" : ""}`} key={row.id}>
+                {row.iconKey !== "object" && <span className="phraseRow__icon"><PixelIcon icon={row.iconKey} size={20} /></span>}
                 {row.kind === "pair" ? <Pair row={row} /> : <Phrase row={row} />}
               </div>
             ))}
