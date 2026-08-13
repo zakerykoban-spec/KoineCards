@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "contentStatus": "audit-in-progress",
-  "sourcePolicy": "V2 editorial audit completed; clear corrections are reasoned in auditNote, modern extensions retain †, and interpretive questions remain explicitly flagged.",
+  "contentStatus": "approved",
+  "sourcePolicy": "V2 editorial audit completed; clear corrections are reasoned in auditNote, modern extensions retain †, and Zak’s two interpretive decisions are resolved.",
   "cards": [
     {
       "id": "001-wake-sleep",
@@ -12,7 +12,7 @@
       "status": "DRAFT v0",
       "date": "2026-01-30",
       "iconKey": "sleep",
-      "contentStatus": "audit-in-progress",
+      "contentStatus": "approved",
       "sections": [
         {
           "id": "001-wake-sleep-main",
@@ -545,23 +545,6 @@
                   "personNumber": "2sg"
                 }
               ]
-            },
-            {
-              "id": "001-wake-sleep-r033",
-              "iconKey": "object",
-              "legacyEmoji": "🫶",
-              "modernTerm": false,
-              "reviewStatus": "needs-decision",
-              "reviewFlags": [
-                "Context is uncertain: σύ μένε may address God (‘you remain’) or coach the learner (‘you, remain’). Choose intended speaker before release."
-              ],
-              "kind": "phrase",
-              "text": "σύ μένε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              },
-              "auditNote": "Context is uncertain: σύ μένε may address God (‘you remain’) or coach the learner (‘you, remain’). Choose intended speaker before release."
             },
             {
               "id": "001-wake-sleep-r034",
@@ -5704,8 +5687,8 @@
     {
       "id": "008-gym-general-1",
       "legacyFile": "008_gym_general_1_DRAFT_v0.txt",
-      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ΓΕΝΙΚΑ Αʹ",
-      "titleEnglish": "Gym — General 1",
+      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ΓΕΝΙΚΑ",
+      "titleEnglish": "Gym — General",
       "domain": "Γυμνάσιον",
       "status": "DRAFT v0",
       "date": "2026-01-30",
@@ -6607,70 +6590,32 @@
       ]
     },
     {
-      "id": "009-gym-day-1",
-      "legacyFile": "009_gym_day_1_DRAFT_v0.txt",
-      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ἩΜΕΡΑ Αʹ",
-      "titleEnglish": "Gym — Day 1",
+      "id": "009-gym-exercises",
+      "legacyFile": "009_gym_day_1_DRAFT_v0.txt + 010_gym_day_2_DRAFT_v0.txt + 011_gym_day_3_DRAFT_v0.txt",
+      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ΜΕΡΗ ΤΟΥ ΣΩΜΑΤΟΣ",
+      "titleEnglish": "Gym — Exercises by Body Part",
       "domain": "Γυμνάσιον",
-      "status": "DRAFT v0",
-      "date": "2026-01-30",
+      "status": "V2",
+      "date": "2026-08-13",
       "iconKey": "weight",
       "contentStatus": "approved",
       "sections": [
         {
-          "id": "009-gym-day-1-s01",
-          "title": "ΠΡΟΘΕΣΙΣ",
+          "id": "009-gym-exercises-s01",
+          "title": "ΣΕΙΡΑΙ† ΚΑΙ ΒΑΡΗ",
           "iconKey": "weight",
           "rows": [
             {
-              "id": "009-gym-day-1-r001",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἡμέρα πρώτη",
-              "auditNote": "Used the ordinal consistently for ‘day one.’"
-            },
-            {
-              "id": "009-gym-day-1-r002",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ σῶμα ἕτοιμον ἐστίν"
-            },
-            {
-              "id": "009-gym-day-1-r003",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μέτρον"
-            }
-          ]
-        },
-        {
-          "id": "009-gym-day-1-s02",
-          "title": "ΑΣΚΗΣΙΣ Αʹ — ΚΑΘΙΣΜΑ ΜΕΤΑ ΒΑΡΟΥΣ† (BB Squat)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "009-gym-day-1-r004",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
+              "id": "009-gym-exercises-r001",
+              "iconKey": "time",
+              "legacyEmoji": "",
+              "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "pair",
               "variants": [
-                "λαμβάνω τὸ βάρος",
-                "λάμβανε τὸ βάρος"
+                "ἀριθμῶ τὰς σειράς†",
+                "ἀρίθμει τὰς σειράς†"
               ],
               "variantGrammar": [
                 {
@@ -6684,45 +6629,214 @@
               ]
             },
             {
-              "id": "009-gym-day-1-r005",
-              "iconKey": "person",
-              "legacyEmoji": "🧍",
+              "id": "009-gym-exercises-r002",
+              "iconKey": "time",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀριθμῶ τὰς κινήσεις†",
+                "ἀρίθμει τὰς κινήσεις†"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r003",
+              "iconKey": "object",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "γράφω τὰ βάρη",
+                "γράφε τὰ βάρη"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r004",
+              "iconKey": "time",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
               "kind": "phrase",
-              "text": "ἵσταμαι ἐπὶ τοῦ ἐδάφους",
+              "text": "ἡ πρώτη σειρά† ἄρχεται"
+            },
+            {
+              "id": "009-gym-exercises-r005",
+              "iconKey": "object",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "γράφω τὸ βάρος τῆς δευτέρας σειρᾶς†",
               "grammar": {
                 "perspective": "self",
                 "personNumber": "1sg"
               }
             },
             {
-              "id": "009-gym-day-1-r006",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
+              "id": "009-gym-exercises-r006",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "τὰ σκέλη ἐργάζονται",
-              "auditNote": "Corrected subject–verb number agreement."
+              "text": "τῇ τρίτῃ σειρᾷ† προστίθημι βάρος",
+              "grammar": {
+                "perspective": "self",
+                "personNumber": "1sg"
+              }
             },
             {
-              "id": "009-gym-day-1-r007",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
+              "id": "009-gym-exercises-r007",
+              "iconKey": "rest",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος ἰσχυρόν ἐστιν",
-              "auditNote": "Replaced the misleading fruit-pit sense of πυρήν with an ancient circumlocution for the body’s center."
+              "text": "μετὰ τὴν τετάρτην σειράν† ἀναπαύομαι",
+              "grammar": {
+                "perspective": "self",
+                "personNumber": "1sg"
+              }
             },
             {
-              "id": "009-gym-day-1-r008",
+              "id": "009-gym-exercises-r008",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "προστίθημι βάρος",
+                "πρόσθες βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r009",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀφαιρῶ βάρος",
+                "ἄφελε βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r010",
+              "iconKey": "rest",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἀναπαύομαι μεταξὺ τῶν σειρῶν†",
+              "grammar": {
+                "perspective": "self",
+                "personNumber": "1sg"
+              }
+            }
+          ]
+        },
+        {
+          "id": "009-gym-exercises-s02",
+          "title": "ΣΚΕΛΗ ΚΑΙ ΓΛΟΥΤΟΙ",
+          "iconKey": "body",
+          "rows": [
+            {
+              "id": "009-gym-exercises-r011",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κάθισμα μετὰ βάρους†"
+            },
+            {
+              "id": "009-gym-exercises-r012",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "πρόσθιον κάθισμα μετὰ βάρους†"
+            },
+            {
+              "id": "009-gym-exercises-r013",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ῥουμανικὴ ἄρσις†"
+            },
+            {
+              "id": "009-gym-exercises-r014",
+              "iconKey": "body",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κάθισμα ἐφ’ ἑνὸς σκέλους†"
+            },
+            {
+              "id": "009-gym-exercises-r015",
               "iconKey": "direction",
-              "legacyEmoji": "⬇️",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -6743,18 +6857,17 @@
               ]
             },
             {
-              "id": "009-gym-day-1-r009",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
+              "id": "009-gym-exercises-r016",
+              "iconKey": "movement",
+              "legacyEmoji": "",
               "modernTerm": false,
-              "reviewStatus": "corrected",
+              "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "pair",
               "variants": [
                 "ἀνίσταμαι",
                 "ἀνίστασο"
               ],
-              "auditNote": "Corrected the voice and retained imperfective coaching aspect.",
               "variantGrammar": [
                 {
                   "perspective": "self",
@@ -6767,260 +6880,549 @@
               ]
             },
             {
-              "id": "009-gym-day-1-r010",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
+              "id": "009-gym-exercises-r017",
+              "iconKey": "body",
+              "legacyEmoji": "",
               "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement and removed a redundant modern label."
-            },
-            {
-              "id": "009-gym-day-1-r011",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r012",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
-              "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "pair",
               "variants": [
-                "σειραί†",
-                "κινήσεις†"
+                "ἀλλάσσω τὸ σκέλος",
+                "ἄλλαξον τὸ σκέλος"
               ],
               "variantGrammar": [
                 {
-                  "perspective": "neutral",
-                  "personNumber": "none"
+                  "perspective": "self",
+                  "personNumber": "1sg"
                 },
                 {
-                  "perspective": "neutral",
-                  "personNumber": "none"
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
                 }
               ]
             },
             {
-              "id": "009-gym-day-1-r013",
-              "iconKey": "rest",
-              "legacyEmoji": "⏳",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀναπαύομαι ὀλίγον",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "009-gym-day-1-s03",
-          "title": "ΑΣΚΗΣΙΣ Βʹ — ῬΟΥΜΑΝΙΚΗ ΑΡΣΙΣ† (Romanian Deadlift)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "009-gym-day-1-r014",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "αἴρω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r015",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τίθημι κάτω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r016",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "009-gym-day-1-r017",
-              "iconKey": "object",
-              "legacyEmoji": "🍑",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ γλουτοί"
-            },
-            {
-              "id": "009-gym-day-1-r018",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "009-gym-day-1-r019",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν"
-            },
-            {
-              "id": "009-gym-day-1-r020",
+              "id": "009-gym-exercises-r018",
               "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
+              "legacyEmoji": "",
+              "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "τὸ βάρος μέτριον ἐστίν"
+              "text": "ὤθησις τῶν ἰσχίων†"
+            },
+            {
+              "id": "009-gym-exercises-r019",
+              "iconKey": "person",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "corrected",
+              "reviewFlags": [],
+              "auditNote": "Zak specified a floor-based hip-thrust setup; replaced the incorrect standing cue with an explicit supine floor position.",
+              "kind": "pair",
+              "variants": [
+                "κεῖμαι ὕπτιος ἐπὶ τοῦ ἐδάφους",
+                "κεῖσο ὕπτιος ἐπὶ τοῦ ἐδάφους"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r020",
+              "iconKey": "direction",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ὠθῶ τὰ ἰσχία ἄνω",
+                "ὤθει τὰ ἰσχία ἄνω"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r021",
+              "iconKey": "body",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κάμπτω τὰ γόνατα",
+                "κάμπτε τὰ γόνατα"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r022",
+              "iconKey": "movement",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἐπαίρω τὰς πτέρνας",
+                "ἔπαιρε τὰς πτέρνας"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             }
           ]
         },
         {
-          "id": "009-gym-day-1-s04",
-          "title": "ΑΣΚΗΣΙΣ Γʹ — ΚΑΘΙΣΜΑ ΕΦ’ ΕΝΟΣ ΣΚΕΛΟΥΣ† (Bulgarian Split Squat)",
-          "iconKey": "weight",
+          "id": "009-gym-exercises-s03",
+          "title": "ΣΤΗΘΟΣ ΚΑΙ ΩΜΟΙ",
+          "iconKey": "body",
           "rows": [
             {
-              "id": "009-gym-day-1-r021",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
+              "id": "009-gym-exercises-r023",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "τὸ σκέλος τὸ δεξιόν"
+              "text": "ὤθησις βάρους ἐπὶ κλίνης κεκλιμένης†"
             },
             {
-              "id": "009-gym-day-1-r022",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ σκέλος τὸ ἀριστερόν"
-            },
-            {
-              "id": "009-gym-day-1-r023",
+              "id": "009-gym-exercises-r024",
               "iconKey": "direction",
-              "legacyEmoji": "⬇️",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καταβιβάζω τὸ βάρος",
+                "καταβίβαζε τὸ βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r025",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ὠθῶ τὸ βάρος",
+                "ὤθει τὸ βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r026",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "πλαγία ἄρσις βαρῶν†"
+            },
+            {
+              "id": "009-gym-exercises-r027",
+              "iconKey": "movement",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "αἴρω τὰ βάρη εἰς τὰ πλάγια",
+                "αἶρε τὰ βάρη εἰς τὰ πλάγια"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r028",
+              "iconKey": "direction",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καταβιβάζω τὰ βάρη βραδέως",
+                "καταβίβαζε τὰ βάρη βραδέως"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r029",
+              "iconKey": "body",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "καταβαίνω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "text": "τὸ στῆθος"
             },
             {
-              "id": "009-gym-day-1-r024",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
+              "id": "009-gym-exercises-r030",
+              "iconKey": "body",
+              "legacyEmoji": "",
               "modernTerm": false,
-              "reviewStatus": "corrected",
+              "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "ἀνίσταμαι",
-              "auditNote": "Corrected the intransitive voice for rising.",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "text": "οἱ ὦμοι"
+            }
+          ]
+        },
+        {
+          "id": "009-gym-exercises-s04",
+          "title": "ΝΩΤΟΣ",
+          "iconKey": "body",
+          "rows": [
+            {
+              "id": "009-gym-exercises-r031",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἕλξις βάρους μιᾷ χειρί†"
             },
             {
-              "id": "009-gym-day-1-r025",
+              "id": "009-gym-exercises-r032",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἕλξις βάρους ἀμφοτέραις χερσίν†"
+            },
+            {
+              "id": "009-gym-exercises-r033",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἕλξις τοῦ σώματος μετὰ βάρους†"
+            },
+            {
+              "id": "009-gym-exercises-r034",
+              "iconKey": "movement",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἕλκω τὸ βάρος",
+                "ἕλκε τὸ βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r035",
               "iconKey": "hand",
-              "legacyEmoji": "🤲",
+              "legacyEmoji": "",
               "modernTerm": false,
-              "reviewStatus": "corrected",
+              "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐφ’ ἑνὸς σκέλους",
-              "auditNote": "Replaced an agreement-poor label with ‘on one leg.’"
+              "kind": "pair",
+              "variants": [
+                "ἀλλάσσω χεῖρα",
+                "ἄλλαξον χεῖρα"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             },
             {
-              "id": "009-gym-day-1-r026",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
+              "id": "009-gym-exercises-r036",
+              "iconKey": "movement",
+              "legacyEmoji": "",
               "modernTerm": false,
-              "reviewStatus": "corrected",
+              "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὁμοίως ποίει",
-              "auditNote": "Used the adverb ‘likewise/equally’ rather than a neuter adjective.",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
+              "kind": "pair",
+              "variants": [
+                "ἕλκω ἐμαυτόν",
+                "ἕλκε σεαυτόν"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             },
             {
-              "id": "009-gym-day-1-r027",
+              "id": "009-gym-exercises-r037",
               "iconKey": "direction",
-              "legacyEmoji": "🔄",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καταβαίνω βραδέως",
+                "κατάβαινε βραδέως"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r038",
+              "iconKey": "body",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "ἀλλάσσω τὸ σκέλος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "text": "ὁ νῶτος"
             }
           ]
         },
         {
-          "id": "009-gym-day-1-s05",
-          "title": "ΑΣΚΗΣΙΣ Δʹ — ΚΥΛΙΣΕΙΣ† (Rollouts)",
-          "iconKey": "weight",
+          "id": "009-gym-exercises-s05",
+          "title": "ΒΡΑΧΙΟΝΕΣ ΚΑΙ ΚΑΡΠΟΙ",
+          "iconKey": "body",
           "rows": [
             {
-              "id": "009-gym-day-1-r028",
-              "iconKey": "object",
-              "legacyEmoji": "🧎",
+              "id": "009-gym-exercises-r039",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κάμψις βραχιόνων†"
+            },
+            {
+              "id": "009-gym-exercises-r040",
+              "iconKey": "body",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κάμπτω τοὺς βραχίονας",
+                "κάμπτε τοὺς βραχίονας"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r041",
+              "iconKey": "weight",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἔκτασις βραχιόνων†"
+            },
+            {
+              "id": "009-gym-exercises-r042",
+              "iconKey": "body",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἐκτείνω τοὺς βραχίονας",
+                "ἔκτεινε τοὺς βραχίονας"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r043",
+              "iconKey": "hand",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κάμπτω τοὺς καρπούς",
+                "κάμπτε τοὺς καρπούς"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            },
+            {
+              "id": "009-gym-exercises-r044",
+              "iconKey": "hand",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἐκτείνω τοὺς καρπούς",
+                "ἔκτεινε τοὺς καρπούς"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "009-gym-exercises-s06",
+          "title": "ΜΕΣΟΝ ΤΟΥ ΣΩΜΑΤΟΣ",
+          "iconKey": "body",
+          "rows": [
+            {
+              "id": "009-gym-exercises-r045",
+              "iconKey": "movement",
+              "legacyEmoji": "",
+              "modernTerm": true,
+              "reviewStatus": "approved",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κυλίσεις†"
+            },
+            {
+              "id": "009-gym-exercises-r046",
+              "iconKey": "person",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -7041,949 +7443,42 @@
               ]
             },
             {
-              "id": "009-gym-day-1-r029",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος ἐργάζεται",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "009-gym-day-1-r030",
-              "iconKey": "direction",
-              "legacyEmoji": "➡️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r031",
-              "iconKey": "direction",
-              "legacyEmoji": "⬅️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἕλκω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r032",
-              "iconKey": "object",
-              "legacyEmoji": "🌬️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀναπνέω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r033",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μέτρον"
-            }
-          ]
-        },
-        {
-          "id": "009-gym-day-1-s06",
-          "title": "ΑΣΚΗΣΙΣ Εʹ — ΦΟΡΑ ΒΑΡΟΥΣ ΜΙᾼ ΧΕΙΡΙ† (Suitcase Carry)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "009-gym-day-1-r034",
-              "iconKey": "object",
-              "legacyEmoji": "📦",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r035",
+              "id": "009-gym-exercises-r047",
               "iconKey": "movement",
-              "legacyEmoji": "🚶",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πορεύομαι",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "kind": "pair",
+              "variants": [
+                "ἐκτείνω τὸ σῶμα",
+                "ἔκτεινε τὸ σῶμα"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             },
             {
-              "id": "009-gym-day-1-r036",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τῇ δεξιᾷ χειρί"
-            },
-            {
-              "id": "009-gym-day-1-r037",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τῇ ἀριστερᾷ χειρί"
-            },
-            {
-              "id": "009-gym-day-1-r038",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μιᾷ χειρί",
-              "auditNote": "Replaced an unsupported neuter label with the idiomatic instrumental phrase ‘with one hand.’"
-            },
-            {
-              "id": "009-gym-day-1-r039",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "009-gym-day-1-r040",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "009-gym-day-1-r041",
-              "iconKey": "direction",
-              "legacyEmoji": "🔄",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀλλάσσω χεῖρα",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "009-gym-day-1-s07",
-          "title": "ΠΡΟΣΘΗΚΗ — ΠΑΝΤΑ",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "009-gym-day-1-r042",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐπαίρω τὰς πτέρνας",
-              "auditNote": "Removed an English gloss from the Greek learning row.",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r043",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ μύες τῶν σκελῶν"
-            },
-            {
-              "id": "009-gym-day-1-r044",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r045",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r046",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μικρόν βάρος"
-            },
-            {
-              "id": "009-gym-day-1-r047",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
-              "modernTerm": true,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὀλίγαι σειραί†"
-            }
-          ]
-        },
-        {
-          "id": "009-gym-day-1-s08",
-          "title": "ΜΕΤΑ ΤΗΝ ΑΣΚΗΣΙΝ",
-          "iconKey": "movement",
-          "rows": [
-            {
-              "id": "009-gym-day-1-r048",
+              "id": "009-gym-exercises-r048",
               "iconKey": "movement",
-              "legacyEmoji": "🚶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βαδίζω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r049",
-              "iconKey": "object",
-              "legacyEmoji": "🌬️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πνέω ἡσύχως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "009-gym-day-1-r050",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": true,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εὐκινησία†",
-              "auditNote": "Removed an English gloss while retaining the marked modern technical sense."
-            },
-            {
-              "id": "009-gym-day-1-r051",
-              "iconKey": "object",
-              "legacyEmoji": "🫶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καλῶς ἔχει"
-            },
-            {
-              "id": "009-gym-day-1-r052",
-              "iconKey": "peace",
-              "legacyEmoji": "🕊️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εἰρήνη"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "010-gym-day-2",
-      "legacyFile": "010_gym_day_2_DRAFT_v0.txt",
-      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ἩΜΕΡΑ Βʹ",
-      "titleEnglish": "Gym — Day 2",
-      "domain": "Γυμνάσιον",
-      "status": "DRAFT v0",
-      "date": "2026-01-30",
-      "iconKey": "weight",
-      "contentStatus": "approved",
-      "sections": [
-        {
-          "id": "010-gym-day-2-s01",
-          "title": "ΠΡΟΘΕΣΙΣ",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r001",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἡμέρα δευτέρα"
-            },
-            {
-              "id": "010-gym-day-2-r002",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ σῶμα ἕτοιμον ἐστίν"
-            },
-            {
-              "id": "010-gym-day-2-r003",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μέτρον"
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s02",
-          "title": "ΑΣΚΗΣΙΣ Αʹ — ΚΛΙΝΗ ΚΕΚΛΙΜΕΝΗ (Incline BB Bench Press)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r004",
-              "iconKey": "sleep",
-              "legacyEmoji": "🛏️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κλίνη κεκλιμένη"
-            },
-            {
-              "id": "010-gym-day-2-r005",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "λαμβάνω τὸ βάρος",
-                "λάμβανε τὸ βάρος"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "010-gym-day-2-r006",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ στῆθος ἐργάζεται"
-            },
-            {
-              "id": "010-gym-day-2-r007",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ βραχίονες"
-            },
-            {
-              "id": "010-gym-day-2-r008",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "010-gym-day-2-r009",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "καταβιβάζω",
-                "καταβίβαζε"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "010-gym-day-2-r010",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "ὠθῶ",
-                "ὤθει"
-              ],
-              "auditNote": "Corrected the present imperative of contracted ὠθέω.",
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "010-gym-day-2-r011",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement and removed a redundant modern label."
-            },
-            {
-              "id": "010-gym-day-2-r012",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r013",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
+              "legacyEmoji": "",
               "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "σειραί†",
-                "κινήσεις†"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "neutral",
-                  "personNumber": "none"
-                },
-                {
-                  "perspective": "neutral",
-                  "personNumber": "none"
-                }
-              ]
+              "kind": "phrase",
+              "text": "ἄρσις σκελῶν ἐκ κρεμάσεως†"
             },
             {
-              "id": "010-gym-day-2-r014",
-              "iconKey": "rest",
-              "legacyEmoji": "⏳",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀναπαύομαι ὀλίγον",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s03",
-          "title": "ΑΣΚΗΣΙΣ Βʹ — ΕΛΞΙΣ ΒΑΡΟΥΣ ΜΙᾼ ΧΕΙΡΙ† (One-Arm DB Row)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r015",
-              "iconKey": "object",
-              "legacyEmoji": "📦",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r016",
+              "id": "009-gym-exercises-r049",
               "iconKey": "person",
-              "legacyEmoji": "🧍",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἵσταμαι ἐπὶ τοῦ ἐδάφους",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r017",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὁ νῶτος"
-            },
-            {
-              "id": "010-gym-day-2-r018",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὁ βραχίων"
-            },
-            {
-              "id": "010-gym-day-2-r019",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τῇ δεξιᾷ χειρί"
-            },
-            {
-              "id": "010-gym-day-2-r020",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τῇ ἀριστερᾷ χειρί"
-            },
-            {
-              "id": "010-gym-day-2-r021",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μιᾷ χειρί",
-              "auditNote": "Replaced an unsupported neuter label with ‘with one hand.’"
-            },
-            {
-              "id": "010-gym-day-2-r022",
-              "iconKey": "direction",
-              "legacyEmoji": "🔄",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀλλάσσω χεῖρα",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s04",
-          "title": "ΑΣΚΗΣΙΣ Γʹ — ΕΛΞΙΣ ΜΕΤΑ ΒΑΡΟΥΣ† (Weighted Pull-Up)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r023",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἕλκω ἐμαυτόν",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r024",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καταβαίνω βραδέως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r025",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὁ νῶτος"
-            },
-            {
-              "id": "010-gym-day-2-r026",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ βραχίονες"
-            },
-            {
-              "id": "010-gym-day-2-r027",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "010-gym-day-2-r028",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "προστίθημι βάρος",
-              "auditNote": "Replaced an isolated infinitive with first-person embodied narration.",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r029",
-              "iconKey": "object",
-              "legacyEmoji": "🪢",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ζώνη",
-              "auditNote": "Removed an unnecessary modern-term marker from an ancient noun."
-            },
-            {
-              "id": "010-gym-day-2-r030",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν"
-            },
-            {
-              "id": "010-gym-day-2-r031",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βραδέως καὶ ἀκριβῶς",
-              "auditNote": "Replaced the misleading modern sense ‘control’ with ‘slowly and precisely.’"
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s05",
-          "title": "ΑΣΚΗΣΙΣ Δʹ — ΠΛΑΓΙΑ ΑΡΣΙΣ† (DB Lateral Raise)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r032",
-              "iconKey": "object",
-              "legacyEmoji": "📦",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὰ βάρη",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r033",
-              "iconKey": "person",
-              "legacyEmoji": "🧍",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἵσταμαι",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r034",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ ὦμοι"
-            },
-            {
-              "id": "010-gym-day-2-r035",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "αἴρω εἰς τὰ πλάγια",
-              "auditNote": "Used the idiomatic directional construction ‘to the sides.’",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r036",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καταβιβάζω βραδέως",
-              "auditNote": "Clarified the exercise cue as lowering slowly.",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r037",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "010-gym-day-2-r038",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μικρόν βάρος"
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s06",
-          "title": "ΑΣΚΗΣΙΣ Εʹ — ΚΑΜΨΙΣ ΒΡΑΧΙΟΝΩΝ (BB Curls)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r039",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r040",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ βραχίονες"
-            },
-            {
-              "id": "010-gym-day-2-r041",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r042",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r043",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "010-gym-day-2-r044",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s07",
-          "title": "ΑΣΚΗΣΙΣ Ϛʹ — ΑΡΣΙΣ ΣΚΕΛΩΝ ΕΚ ΚΡΕΜΑΣΕΩΣ† (Hanging Leg Raise)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "010-gym-day-2-r045",
-              "iconKey": "object",
-              "legacyEmoji": "🪢",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -7995,30 +7490,9 @@
               }
             },
             {
-              "id": "010-gym-day-2-r046",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "010-gym-day-2-r047",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "010-gym-day-2-r048",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
+              "id": "009-gym-exercises-r050",
+              "iconKey": "movement",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -8030,853 +7504,92 @@
               }
             },
             {
-              "id": "010-gym-day-2-r049",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
+              "id": "009-gym-exercises-r051",
+              "iconKey": "body",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "καταβιβάζω βραδέως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r050",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βραδέως καὶ ἀκριβῶς",
-              "auditNote": "Replaced the misleading modern sense ‘control’ with ‘slowly and precisely.’"
+              "text": "τὸ μέσον τοῦ σώματος"
             }
           ]
         },
         {
-          "id": "010-gym-day-2-s08",
-          "title": "ΠΡΟΣΘΗΚΗ — ΠΑΝΤΑ",
+          "id": "009-gym-exercises-s07",
+          "title": "ΦΟΡΑ ΒΑΡΩΝ†",
           "iconKey": "weight",
           "rows": [
             {
-              "id": "010-gym-day-2-r051",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐπαίρω τὰς πτέρνας",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r052",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ μύες τῶν σκελῶν"
-            },
-            {
-              "id": "010-gym-day-2-r053",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r054",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r055",
+              "id": "009-gym-exercises-r052",
               "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μικρόν βάρος"
-            },
-            {
-              "id": "010-gym-day-2-r056",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
+              "legacyEmoji": "",
               "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
               "kind": "phrase",
-              "text": "ὀλίγαι σειραί†"
-            }
-          ]
-        },
-        {
-          "id": "010-gym-day-2-s09",
-          "title": "ΜΕΤΑ ΤΗΝ ΑΣΚΗΣΙΝ",
-          "iconKey": "movement",
-          "rows": [
+              "text": "φορὰ βάρους μιᾷ χειρί†"
+            },
             {
-              "id": "010-gym-day-2-r057",
+              "id": "009-gym-exercises-r053",
               "iconKey": "movement",
-              "legacyEmoji": "🚶",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βαδίζω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "kind": "pair",
+              "variants": [
+                "πορεύομαι φέρων τὸ βάρος",
+                "πορεύου φέρων τὸ βάρος"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             },
             {
-              "id": "010-gym-day-2-r058",
-              "iconKey": "object",
-              "legacyEmoji": "🌬️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πνέω ἡσύχως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "010-gym-day-2-r059",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": true,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εὐκινησία†",
-              "auditNote": "Removed an English gloss while retaining the marked modern technical sense."
-            },
-            {
-              "id": "010-gym-day-2-r060",
-              "iconKey": "object",
-              "legacyEmoji": "🫶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καλῶς ἔχει"
-            },
-            {
-              "id": "010-gym-day-2-r061",
-              "iconKey": "peace",
-              "legacyEmoji": "🕊️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εἰρήνη"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "011-gym-day-3",
-      "legacyFile": "011_gym_day_3_DRAFT_v0.txt",
-      "titleGreek": "ΓΥΜΝΑΣΙΟΝ — ἩΜΕΡΑ Γʹ",
-      "titleEnglish": "Gym — Day 3",
-      "domain": "Γυμνάσιον",
-      "status": "DRAFT v0",
-      "date": "2026-01-30",
-      "iconKey": "weight",
-      "contentStatus": "audit-in-progress",
-      "sections": [
-        {
-          "id": "011-gym-day-3-s01",
-          "title": "ΠΡΟΘΕΣΙΣ",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r001",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἡμέρα τρίτη"
-            },
-            {
-              "id": "011-gym-day-3-r002",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ σῶμα ἕτοιμον ἐστίν"
-            },
-            {
-              "id": "011-gym-day-3-r003",
+              "id": "009-gym-exercises-r054",
               "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μέτρον"
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s02",
-          "title": "ΑΣΚΗΣΙΣ Αʹ — ΠΡΟΣΘΙΟΝ ΚΑΘΙΣΜΑ ΜΕΤΑ ΒΑΡΟΥΣ† (Front BB Squat)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r004",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "λαμβάνω τὸ βάρος",
-                "λάμβανε τὸ βάρος"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "011-gym-day-3-r005",
-              "iconKey": "person",
-              "legacyEmoji": "🧍",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἵσταμαι ἐπὶ τοῦ ἐδάφους",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r006",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "011-gym-day-3-r007",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "011-gym-day-3-r008",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "καταβαίνω",
-                "κατάβαινε"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "011-gym-day-3-r009",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "ἀνίσταμαι",
-                "ἀνίστασο"
-              ],
-              "auditNote": "Corrected the voice and retained imperfective coaching aspect.",
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "011-gym-day-3-r010",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement and removed a redundant modern label."
-            },
-            {
-              "id": "011-gym-day-3-r011",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r012",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
+              "legacyEmoji": "",
               "modernTerm": true,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "σειραί†",
-                "κινήσεις†"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "neutral",
-                  "personNumber": "none"
-                },
-                {
-                  "perspective": "neutral",
-                  "personNumber": "none"
-                }
-              ]
+              "kind": "phrase",
+              "text": "φορὰ βαρῶν ἀμφοτέραις χερσίν†"
             },
             {
-              "id": "011-gym-day-3-r013",
-              "iconKey": "rest",
-              "legacyEmoji": "⏳",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀναπαύομαι ὀλίγον",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s03",
-          "title": "ΑΣΚΗΣΙΣ Βʹ — ὨΘΗΣΙΣ ἹΣΧΙΩΝ (BB Hip Thrust)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r014",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r015",
-              "iconKey": "person",
-              "legacyEmoji": "🧍",
-              "modernTerm": false,
-              "reviewStatus": "needs-decision",
-              "reviewFlags": [
-                "ἵσταμαι / ἵστασο does not describe a normal hip-thrust setup. Decide whether this row should cue sitting, lying, or the start position used in the actual routine."
-              ],
-              "kind": "pair",
-              "variants": [
-                "ἵσταμαι",
-                "ἵστασο"
-              ],
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ],
-              "auditNote": "ἵσταμαι / ἵστασο does not describe a normal hip-thrust setup. Decide whether this row should cue sitting, lying, or the start position used in the actual routine."
-            },
-            {
-              "id": "011-gym-day-3-r016",
-              "iconKey": "object",
-              "legacyEmoji": "🍑",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ γλουτοί"
-            },
-            {
-              "id": "011-gym-day-3-r017",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "011-gym-day-3-r018",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "011-gym-day-3-r019",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "pair",
-              "variants": [
-                "ὠθῶ",
-                "ὤθει"
-              ],
-              "auditNote": "Corrected the present imperative of contracted ὠθέω.",
-              "variantGrammar": [
-                {
-                  "perspective": "self",
-                  "personNumber": "1sg"
-                },
-                {
-                  "perspective": "addressed",
-                  "personNumber": "2sg"
-                }
-              ]
-            },
-            {
-              "id": "011-gym-day-3-r020",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κατέρχομαι βραδέως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r021",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "011-gym-day-3-r022",
-              "iconKey": "weight",
-              "legacyEmoji": "⚖️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μέτριον βάρος"
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s04",
-          "title": "ΑΣΚΗΣΙΣ Γʹ — ΕΛΞΙΣ ΒΑΡΟΥΣ† (BB Row)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r023",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r024",
-              "iconKey": "person",
-              "legacyEmoji": "🧍",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἵσταμαι ἐπὶ τοῦ ἐδάφους",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r025",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὁ νῶτος"
-            },
-            {
-              "id": "011-gym-day-3-r026",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ βραχίονες"
-            },
-            {
-              "id": "011-gym-day-3-r027",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἕλκω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r028",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καταβιβάζω βραδέως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r029",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "011-gym-day-3-r030",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βραδέως καὶ ἀκριβῶς",
-              "auditNote": "Replaced the misleading modern sense ‘control’ with ‘slowly and precisely.’"
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s05",
-          "title": "ΑΣΚΗΣΙΣ Δʹ — ΣΥΝΔΥΑΣΜΟΣ† (Biceps / Triceps Superset)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r031",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ποιῶ ἄνευ ἀναπαύσεως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s06",
-          "title": "ΚΑΜΨΙΣ / ΕΚΤΑΣΙΣ ΒΡΑΧΙΟΝΩΝ† (EZ Curls / Skull Crushers)",
-          "iconKey": "body",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r032",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r033",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r034",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r035",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "011-gym-day-3-r036",
-              "iconKey": "body",
-              "legacyEmoji": "💪",
-              "modernTerm": true,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἔκτασις βραχιόνων†",
-              "auditNote": "Converted an embedded English subsection label into a marked Greek exercise label."
-            },
-            {
-              "id": "011-gym-day-3-r037",
-              "iconKey": "weight",
-              "legacyEmoji": "🏋️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὸ βάρος",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r038",
-              "iconKey": "direction",
-              "legacyEmoji": "⬆️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r039",
-              "iconKey": "direction",
-              "legacyEmoji": "⬇️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r040",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Corrected feminine agreement."
-            },
-            {
-              "id": "011-gym-day-3-r041",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r042",
-              "iconKey": "rest",
-              "legacyEmoji": "⏳",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀναπαύομαι ὀλίγον",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s07",
-          "title": "ΑΣΚΗΣΙΣ Εʹ — ΦΟΡΑ ΒΑΡΩΝ ΑΜΦΟΤΕΡΑΙΣ ΧΕΡΣΙΝ† (Farmer Carry)",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r043",
-              "iconKey": "object",
-              "legacyEmoji": "📦",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "λαμβάνω τὰ βάρη",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r044",
+              "id": "009-gym-exercises-r055",
               "iconKey": "movement",
-              "legacyEmoji": "🚶",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πορεύομαι",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
+              "kind": "pair",
+              "variants": [
+                "πορεύομαι φέρων τὰ βάρη",
+                "πορεύου φέρων τὰ βάρη"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             },
             {
-              "id": "011-gym-day-3-r045",
+              "id": "009-gym-exercises-r056",
               "iconKey": "hand",
-              "legacyEmoji": "✋",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -8884,9 +7597,9 @@
               "text": "τῇ δεξιᾷ χειρί"
             },
             {
-              "id": "011-gym-day-3-r046",
+              "id": "009-gym-exercises-r057",
               "iconKey": "hand",
-              "legacyEmoji": "✋",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
@@ -8894,209 +7607,27 @@
               "text": "τῇ ἀριστερᾷ χειρί"
             },
             {
-              "id": "011-gym-day-3-r047",
-              "iconKey": "hand",
-              "legacyEmoji": "🤲",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἀμφοτέραις χερσίν",
-              "auditNote": "Replaced a malformed, unaccented label with the idiomatic phrase ‘with both hands.’"
-            },
-            {
-              "id": "011-gym-day-3-r048",
-              "iconKey": "body",
-              "legacyEmoji": "🫀",
-              "modernTerm": false,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὸ μέσον τοῦ σώματος",
-              "auditNote": "Replaced a misleading modern semantic calque."
-            },
-            {
-              "id": "011-gym-day-3-r049",
-              "iconKey": "body",
-              "legacyEmoji": "🦵",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "τὰ σκέλη"
-            },
-            {
-              "id": "011-gym-day-3-r050",
-              "iconKey": "rest",
-              "legacyEmoji": "⏳",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μένω ὀλίγον",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r051",
-              "iconKey": "attention",
-              "legacyEmoji": "⚠️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πρόσεχε",
-              "grammar": {
-                "perspective": "addressed",
-                "personNumber": "2sg"
-              }
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s08",
-          "title": "ΠΡΟΣΘΗΚΗ — ΠΑΝΤΑ",
-          "iconKey": "weight",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r052",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐπαίρω τὰς πτέρνας",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r053",
-              "iconKey": "body",
-              "legacyEmoji": "🦶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "οἱ μύες τῶν σκελῶν"
-            },
-            {
-              "id": "011-gym-day-3-r054",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "κάμπτω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r055",
-              "iconKey": "hand",
-              "legacyEmoji": "✋",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ἐκτείνω τοὺς καρπούς",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r056",
+              "id": "009-gym-exercises-r058",
               "iconKey": "weight",
-              "legacyEmoji": "⚖️",
+              "legacyEmoji": "",
               "modernTerm": false,
               "reviewStatus": "approved",
               "reviewFlags": [],
-              "kind": "phrase",
-              "text": "μικρόν βάρος"
-            },
-            {
-              "id": "011-gym-day-3-r057",
-              "iconKey": "object",
-              "legacyEmoji": "🔁",
-              "modernTerm": true,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "ὀλίγαι σειραί†"
-            }
-          ]
-        },
-        {
-          "id": "011-gym-day-3-s09",
-          "title": "ΜΕΤΑ ΤΗΝ ΑΣΚΗΣΙΝ",
-          "iconKey": "movement",
-          "rows": [
-            {
-              "id": "011-gym-day-3-r058",
-              "iconKey": "movement",
-              "legacyEmoji": "🚶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "βαδίζω",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r059",
-              "iconKey": "object",
-              "legacyEmoji": "🌬️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "πνέω ἡσύχως",
-              "grammar": {
-                "perspective": "self",
-                "personNumber": "1sg"
-              }
-            },
-            {
-              "id": "011-gym-day-3-r060",
-              "iconKey": "think",
-              "legacyEmoji": "🧠",
-              "modernTerm": true,
-              "reviewStatus": "corrected",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εὐκινησία†",
-              "auditNote": "Removed an English gloss while retaining the marked modern technical sense."
-            },
-            {
-              "id": "011-gym-day-3-r061",
-              "iconKey": "object",
-              "legacyEmoji": "🫶",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "καλῶς ἔχει"
-            },
-            {
-              "id": "011-gym-day-3-r062",
-              "iconKey": "peace",
-              "legacyEmoji": "🕊️",
-              "modernTerm": false,
-              "reviewStatus": "approved",
-              "reviewFlags": [],
-              "kind": "phrase",
-              "text": "εἰρήνη"
+              "kind": "pair",
+              "variants": [
+                "τίθημι κάτω τὰ βάρη",
+                "θὲς κάτω τὰ βάρη"
+              ],
+              "variantGrammar": [
+                {
+                  "perspective": "self",
+                  "personNumber": "1sg"
+                },
+                {
+                  "perspective": "addressed",
+                  "personNumber": "2sg"
+                }
+              ]
             }
           ]
         }
@@ -10992,5 +9523,5 @@
       ]
     }
   ],
-  "auditDate": "2026-08-12"
+  "auditDate": "2026-08-13"
 }

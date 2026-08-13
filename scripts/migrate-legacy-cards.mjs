@@ -5,6 +5,14 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const legacyDirectory = path.join(root, "cards");
 const outputFile = path.join(root, "src", "content", "cards.json");
+
+if (fs.existsSync(outputFile)) {
+  const currentDocument = JSON.parse(fs.readFileSync(outputFile, "utf8"));
+  if (currentDocument.schemaVersion === 2 && currentDocument.contentStatus === "approved") {
+    throw new Error("Refusing to overwrite the approved canonical V2 corpus with legacy card snapshots.");
+  }
+}
+
 const greekPattern = /\p{Script=Greek}/u;
 const lowercasePattern = /\p{Ll}/u;
 const pictographPattern = /\p{Extended_Pictographic}/u;

@@ -16,7 +16,8 @@ const perspectives = new Set(["self", "addressed", "neutral"]);
 const personNumbers = new Set(["1sg", "1pl", "2sg", "2pl", "none"]);
 
 if (document.schemaVersion !== 2) errors.push("schemaVersion must be 2");
-if (document.cards?.length !== 13) errors.push(`expected 13 cards, found ${document.cards?.length ?? 0}`);
+if (document.cards?.length !== 11) errors.push(`expected 11 cards, found ${document.cards?.length ?? 0}`);
+if (document.contentStatus !== "approved") errors.push("document contentStatus must be approved");
 
 function inspectString(value, label) {
   if (typeof value !== "string") return;
@@ -70,6 +71,11 @@ for (const card of document.cards ?? []) {
 
 if (errors.length > 0) {
   console.error(errors.join("\n"));
+  process.exit(1);
+}
+
+if (unresolved > 0 || decisions > 0) {
+  console.error(`content audit is incomplete: ${unresolved} unreviewed, ${decisions} flagged`);
   process.exit(1);
 }
 
