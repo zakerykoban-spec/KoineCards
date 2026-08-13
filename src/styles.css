@@ -271,9 +271,8 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   letter-spacing: .04em;
 }
 .phraseStack { display: grid; min-width: 0; gap: 9px; padding-bottom: 15px; }
-.phraseRow { display: grid; min-width: 0; grid-template-columns: 25px minmax(0, 1fr); gap: 8px; align-items: stretch; }
-.phraseRow.phraseRow--withoutIcon { grid-template-columns: minmax(0, 1fr); }
-.phraseRow__icon { display: flex; justify-content: center; padding-top: 10px; color: #8b7557; }
+.phraseRow { display: grid; min-width: 0; grid-template-columns: 32px minmax(0, 1fr); gap: 8px; align-items: stretch; }
+.phraseRow__icon { display: flex; justify-content: center; padding-top: 8px; }
 
 .phrasePair {
   position: relative;
@@ -349,32 +348,34 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 }
 
 .pixelIcon {
+  position: relative;
   display: block;
   flex: 0 0 auto;
   overflow: visible;
-  --pixel-aegean-light: #5f9ca4;
-  --pixel-aegean: #2d6772;
-  --pixel-bone: #fff0c8;
-  --pixel-brown: #704027;
-  --pixel-dark: #352016;
-  --pixel-gold: #c99443;
-  --pixel-olive: #68703a;
-  --pixel-parchment: #f2dfb0;
-  --pixel-skin: #d1844b;
-  --pixel-terracotta: #b85d37;
+  background-image: url("./assets/koine-icon-sheet.webp");
+  background-repeat: no-repeat;
+  background-size: 600% 600%;
+  image-rendering: auto;
 }
-.pixelIcon--emblem { filter: drop-shadow(1px 1px 0 rgba(36, 26, 19, .24)); }
-.pixelIcon--glyph { opacity: .9; }
-.pixelIcon__aegeanLight { fill: var(--pixel-aegean-light); }
-.pixelIcon__aegean { fill: var(--pixel-aegean); }
-.pixelIcon__bone { fill: var(--pixel-bone); }
-.pixelIcon__brown { fill: var(--pixel-brown); }
-.pixelIcon__dark { fill: var(--pixel-dark); }
-.pixelIcon__gold { fill: var(--pixel-gold); }
-.pixelIcon__olive { fill: var(--pixel-olive); }
-.pixelIcon__parchment { fill: var(--pixel-parchment); }
-.pixelIcon__skin { fill: var(--pixel-skin); }
-.pixelIcon__terracotta { fill: var(--pixel-terracotta); }
+.pixelIcon--emblem { filter: drop-shadow(1px 2px 0 rgba(36, 26, 19, .28)); }
+.pixelIcon--glyph { filter: drop-shadow(1px 1px 0 rgba(36, 26, 19, .18)); }
+.pixelIcon[data-multiplier="2"]::after {
+  position: absolute;
+  right: -3px;
+  bottom: -2px;
+  display: grid;
+  width: 12px;
+  height: 12px;
+  place-items: center;
+  color: var(--parchment-light);
+  background: var(--terracotta-dark);
+  border: 1px solid var(--gold);
+  content: "2";
+  font-family: ui-monospace, monospace;
+  font-size: 8px;
+  font-weight: 900;
+  line-height: 1;
+}
 .emptyState { padding: 30px; color: var(--parchment-light); font-family: Georgia, "Times New Roman", serif; font-size: 22px; }
 
 .updateNotice {
@@ -416,8 +417,8 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .readerHero { padding: 18px 14px; }
   .readerHero h1 { padding-right: 45px; }
   .cardSection { padding: 17px 10px 4px; }
-  .phraseRow { grid-template-columns: 20px minmax(0, 1fr); gap: 5px; }
-  .phraseRow__icon { padding-top: 11px; }
+  .phraseRow { grid-template-columns: 30px minmax(0, 1fr); gap: 5px; }
+  .phraseRow__icon { padding-top: 8px; }
   .phrasePair { grid-template-columns: 1fr; }
   .phraseLane + .phraseLane { border-top: 1px solid #bca272; border-left: 0; }
   .phraseLane--addressed { box-shadow: inset 4px 0 0 var(--aegean); }

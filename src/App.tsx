@@ -99,7 +99,7 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
   return (
     <article className="reader">
       <header className="readerHero">
-        <PixelIcon icon={card.iconKey} size={42} />
+        <PixelIcon icon={card.iconKey} meaning={card.id} size={52} />
         <div>
           <p className="eyebrow">{card.domain}</p>
           <h1 lang="grc">{card.titleGreek}</h1>
@@ -118,12 +118,19 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
       {card.sections.map((section) => (
         <section className="cardSection" key={section.id}>
           {section.title && (
-            <h2><PixelIcon icon={section.iconKey} size={22} /><span lang="grc">{section.title}</span></h2>
+            <h2><PixelIcon icon={section.iconKey} meaning={section.title} size={28} /><span lang="grc">{section.title}</span></h2>
           )}
           <div className="phraseStack">
             {section.rows.map((row) => (
-              <div className={`phraseRow ${row.iconKey === "object" ? "phraseRow--withoutIcon" : ""}`} key={row.id}>
-                {row.iconKey !== "object" && <span className="phraseRow__icon"><PixelIcon icon={row.iconKey} size={20} /></span>}
+              <div className="phraseRow" key={row.id}>
+                <span className="phraseRow__icon">
+                  <PixelIcon
+                    icon={row.iconKey}
+                    legacyEmoji={row.legacyEmoji}
+                    meaning={row.kind === "pair" ? row.variants.join(" ") : row.text}
+                    size={28}
+                  />
+                </span>
                 {row.kind === "pair" ? <Pair row={row} /> : <Phrase row={row} />}
               </div>
             ))}
@@ -170,7 +177,7 @@ export function App() {
     <div className="appShell">
       <header className="topbar">
         <button aria-label="Koine Cards home" className="brand" onClick={() => navigate({ view: "domains" })} type="button">
-          <PixelIcon icon="object" size={24} />
+          <PixelIcon icon="object" meaning="brand" size={30} />
           <span><b lang="grc">ΚΟΙΝΗ</b><small>CARDS</small></span>
         </button>
         {route.view !== "domains" && <button className="backButton" lang="grc" onClick={goBack} type="button"><span aria-hidden="true">‹</span> ὀπίσω</button>}
@@ -187,7 +194,7 @@ export function App() {
 
             {lastCard && (
               <button className="continueCard" onClick={() => navigate({ view: "card", cardId: lastCard.id })} type="button">
-                <PixelIcon icon={lastCard.iconKey} size={28} />
+                <PixelIcon icon={lastCard.iconKey} meaning={lastCard.id} size={36} />
                 <span><small lang="grc">ἀνάγνωθι πάλιν</small><b lang="grc">{lastCard.titleGreek}</b></span>
                 <span aria-hidden="true">›</span>
               </button>
@@ -197,7 +204,7 @@ export function App() {
               {domains.map(({ domain, cards: domainCards }, index) => (
                 <button className="domainTile" key={domain} onClick={() => navigate({ view: "domain", domain })} type="button">
                   <span className="domainTile__number">{String(index + 1).padStart(2, "0")}</span>
-                  <PixelIcon icon={domainCards[0].iconKey} size={34} />
+                  <PixelIcon icon={domainCards[0].iconKey} meaning={domainCards[0].id} size={42} />
                   <span className="domainTile__copy"><b lang="grc">{domain}</b><small>{domainCards.length} {domainCards.length === 1 ? "card" : "cards"}</small></span>
                   <span aria-hidden="true">›</span>
                 </button>
@@ -217,7 +224,7 @@ export function App() {
               {activeDomain.cards.map((card, index) => (
                 <button className="cardTile" key={card.id} onClick={() => navigate({ view: "card", cardId: card.id })} type="button">
                   <span className="cardTile__number">{String(index + 1).padStart(2, "0")}</span>
-                  <PixelIcon icon={card.iconKey} size={32} />
+                  <PixelIcon icon={card.iconKey} meaning={card.id} size={40} />
                   <span className="cardTile__copy"><b lang="grc">{card.titleGreek}</b><small>{card.titleEnglish}</small></span>
                   <span aria-hidden="true">›</span>
                 </button>
