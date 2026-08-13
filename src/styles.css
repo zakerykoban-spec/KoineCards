@@ -239,12 +239,16 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .perspectiveKey__self { color: var(--terracotta-dark); }
 .perspectiveKey__addressed { color: var(--aegean-dark); }
 
-.speakerMark { position: relative; display: inline-block; width: 17px; height: 14px; flex: 0 0 auto; }
+.speakerMark { position: relative; display: inline-block; width: 18px; height: 14px; flex: 0 0 auto; }
+.speakerMark--plural { width: 23px; }
+.speakerMark__figure { position: absolute; top: 0; left: 0; width: 9px; height: 14px; }
+.speakerMark__figure--second { top: 2px; left: 6px; opacity: .72; }
 .speakerMark__head { position: absolute; top: 0; left: 2px; width: 5px; height: 5px; background: currentColor; }
 .speakerMark__body { position: absolute; bottom: 0; left: 0; width: 9px; height: 7px; background: currentColor; }
 .speakerMark__voice { position: absolute; top: 3px; right: 0; width: 5px; height: 2px; background: currentColor; }
 .speakerMark__voice::after { position: absolute; top: 4px; right: 1px; width: 3px; height: 2px; background: currentColor; content: ""; }
 .speakerMark--self { transform: scaleX(-1); }
+.speakerMark--neutral .speakerMark__voice { display: none; }
 
 .cardSection { padding: 19px 20px 5px; }
 .cardSection + .cardSection { border-top: 1px solid rgba(117, 82, 46, .23); }
@@ -275,7 +279,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .phraseLane {
   position: relative;
   min-width: 0;
-  padding: 11px 10px 11px 38px;
+  padding: 11px 10px 11px 52px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(18px, 4.7vw, 22px);
   line-height: 1.35;
@@ -283,21 +287,25 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .phraseLane + .phraseLane { border-left: 1px solid #bca272; }
 .phraseLane--self { box-shadow: inset 4px 0 0 var(--terracotta); }
 .phraseLane--addressed { box-shadow: inset 4px 0 0 var(--aegean); }
-.phraseLane--extra { grid-column: 1 / -1; padding-left: 12px; color: var(--terracotta-dark); border-top: 1px dashed #b58c59; border-left: 0 !important; }
-.phraseLane__marker {
+.phraseLane--neutral { padding-left: 12px; box-shadow: inset 4px 0 0 var(--olive); }
+.speakerCue {
   position: absolute;
-  top: 11px;
-  left: 11px;
+  top: 10px;
+  left: 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1px;
+  gap: 0;
+  color: var(--ink-soft);
   font-family: ui-monospace, monospace;
-  font-size: 9px;
+  font-size: 8px;
   font-weight: 900;
+  line-height: 1;
 }
-.phraseLane--self .phraseLane__marker { color: var(--terracotta-dark); }
-.phraseLane--addressed .phraseLane__marker { color: var(--aegean-dark); }
+.phraseLane--self .speakerCue,
+.singlePhrase--self .speakerCue { color: var(--terracotta-dark); }
+.phraseLane--addressed .speakerCue,
+.singlePhrase--addressed .speakerCue { color: var(--aegean-dark); }
 
 .singlePhrase {
   position: relative;
@@ -310,6 +318,10 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   font-size: clamp(18px, 4.7vw, 22px);
   line-height: 1.35;
 }
+.singlePhrase--self,
+.singlePhrase--addressed { padding-left: 50px; }
+.singlePhrase--self { border-left-color: var(--terracotta); }
+.singlePhrase--addressed { border-left-color: var(--aegean); }
 .singlePhrase--note { color: var(--ink-soft); border-left-color: #9e8c69; font-family: inherit; font-size: 12px; }
 .reviewFlag {
   position: absolute;
@@ -389,7 +401,6 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .phrasePair { grid-template-columns: 1fr; }
   .phraseLane + .phraseLane { border-top: 1px solid #bca272; border-left: 0; }
   .phraseLane--addressed { box-shadow: inset 4px 0 0 var(--aegean); }
-  .phraseLane--extra { grid-column: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

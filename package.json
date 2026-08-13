@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "migrate:content": "node scripts/migrate-legacy-cards.mjs",
+    "audit:greek": "node scripts/apply-greek-audit.mjs",
     "check:content": "node scripts/validate-content.mjs",
     "typecheck": "tsc -b --pretty false",
     "test": "vitest run",

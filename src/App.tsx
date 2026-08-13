@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useRegisterSW } from "virtual:pwa-register/react";
 import { PixelIcon } from "./components/PixelIcon";
 import { cards, domains, findCard } from "./content/cards";
-import type { CardRow, KoineCard, PairRow } from "./content/schema";
+import type { CardRow, GrammarCue, KoineCard, PairRow } from "./content/schema";
 
 type Route =
   | { view: "domains" }
@@ -24,37 +24,65 @@ function navigate(route: Route) {
   if (route.view === "card") window.location.hash = `/card/${encodeURIComponent(route.cardId)}`;
 }
 
-function SpeakerMark({ perspective }: { perspective: "self" | "addressed" }) {
+function SpeakerMark({ cue }: { cue: GrammarCue }) {
+  const plural = cue.personNumber.endsWith("pl");
   return (
-    <span aria-hidden="true" className={`speakerMark speakerMark--${perspective}`}>
-      <span className="speakerMark__head" />
-      <span className="speakerMark__body" />
+    <span aria-hidden="true" className={`speakerMark speakerMark--${cue.perspective} ${plural ? "speakerMark--plural" : ""}`}>
+      <span className="speakerMark__figure">
+        <span className="speakerMark__head" />
+        <span className="speakerMark__body" />
+      </span>
+      {plural && (
+        <span className="speakerMark__figure speakerMark__figure--second">
+          <span className="speakerMark__head" />
+          <span className="speakerMark__body" />
+        </span>
+      )}
       <span className="speakerMark__voice" />
     </span>
   );
 }
 
+function cueLabel(cue: GrammarCue) {
+  if (cue.personNumber === "1sg") return "ἐγώ";
+  if (cue.personNumber === "1pl") return "ἡμεῖς";
+  if (cue.personNumber === "2sg") return "σύ";
+  if (cue.personNumber === "2pl") return "ὑμεῖς";
+  return "";
+}
+
+function SpeakerCue({ cue }: { cue: GrammarCue }) {
+  if (cue.perspective === "neutral") return null;
+  return (
+    <span aria-label={`${cue.perspective} ${cue.personNumber}`} className="speakerCue">
+      <SpeakerMark cue={cue} />
+      <span lang="grc">{cueLabel(cue)}</span>
+    </span>
+  );
+}
+
 function Pair({ row }: { row: PairRow }) {
-  const [selfText, addressedText, ...extra] = row.variants;
   return (
     <div className={`phrasePair ${row.reviewStatus === "needs-decision" ? "phrasePair--flagged" : ""}`}>
-      <div className="phraseLane phraseLane--self">
-        <span className="phraseLane__marker"><SpeakerMark perspective="self" /><span>α</span></span>
-        <span lang="grc">{selfText}</span>
-      </div>
-      <div className="phraseLane phraseLane--addressed">
-        <span className="phraseLane__marker"><SpeakerMark perspective="addressed" /><span>β</span></span>
-        <span lang="grc">{addressedText}</span>
-      </div>
-      {extra.map((variant, index) => <div className="phraseLane phraseLane--extra" key={`${row.id}-${index}`} lang="grc">{variant}</div>)}
+      {row.variants.map((variant, index) => {
+        const cue = row.variantGrammar[index];
+        return (
+          <div className={`phraseLane phraseLane--${cue.perspective}`} key={`${row.id}-${index}`}>
+            <SpeakerCue cue={cue} />
+            <span lang="grc">{variant}</span>
+          </div>
+        );
+      })}
       {row.reviewStatus === "needs-decision" && <span aria-label="Greek review needed" className="reviewFlag">?</span>}
     </div>
   );
 }
 
 function Phrase({ row }: { row: Exclude<CardRow, PairRow> }) {
+  const perspective = row.grammar?.perspective ?? "neutral";
   return (
-    <div className={`singlePhrase ${row.kind === "note" ? "singlePhrase--note" : ""}`}>
+    <div className={`singlePhrase singlePhrase--${perspective} ${row.kind === "note" ? "singlePhrase--note" : ""}`}>
+      {row.grammar && <SpeakerCue cue={row.grammar} />}
       <span lang={row.kind === "note" ? "en" : "grc"}>{row.text}</span>
       {row.reviewStatus === "needs-decision" && <span aria-label="Greek review needed" className="reviewFlag">?</span>}
     </div>
@@ -77,12 +105,14 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
           <h1 lang="grc">{card.titleGreek}</h1>
           <p>{card.titleEnglish}</p>
         </div>
-        <span className="auditSeal" title="Greek content audit in progress">δοκιμάζεται</span>
+        <span className="auditSeal" title={card.contentStatus === "approved" ? "Greek audit complete" : "Greek decision pending"}>
+          {card.contentStatus === "approved" ? "δεδοκίμασται" : "κρίνεται"}
+        </span>
       </header>
 
       <div className="perspectiveKey" aria-label="Speaker perspective key">
-        <span className="perspectiveKey__self"><SpeakerMark perspective="self" /> α · self voice</span>
-        <span className="perspectiveKey__addressed"><SpeakerMark perspective="addressed" /> β · addressed voice</span>
+        <span className="perspectiveKey__self"><SpeakerMark cue={{ perspective: "self", personNumber: "1sg" }} /> ἐγώ / ἡμεῖς · self voice</span>
+        <span className="perspectiveKey__addressed"><SpeakerMark cue={{ perspective: "addressed", personNumber: "2sg" }} /> σύ / ὑμεῖς · addressed voice</span>
       </div>
 
       {card.sections.map((section) => (

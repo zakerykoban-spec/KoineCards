@@ -1,5 +1,6 @@
 export type ReviewStatus = "unreviewed" | "needs-decision" | "approved" | "corrected";
-export type Perspective = "unresolved" | "self" | "addressed" | "dialogue";
+export type Perspective = "self" | "addressed" | "neutral";
+export type PersonNumber = "1sg" | "1pl" | "2sg" | "2pl" | "none";
 export type IconKey =
   | "attention"
   | "baby"
@@ -38,17 +39,24 @@ interface BaseRow {
   modernTerm: boolean;
   reviewStatus: ReviewStatus;
   reviewFlags: string[];
+  auditNote?: string;
+}
+
+export interface GrammarCue {
+  perspective: Perspective;
+  personNumber: PersonNumber;
 }
 
 export interface PairRow extends BaseRow {
   kind: "pair";
   variants: string[];
-  perspective: Perspective;
+  variantGrammar: GrammarCue[];
 }
 
 export interface PhraseRow extends BaseRow {
   kind: "phrase" | "note";
   text: string;
+  grammar?: GrammarCue;
 }
 
 export type CardRow = PairRow | PhraseRow;
@@ -77,5 +85,6 @@ export interface CardDocument {
   schemaVersion: 2;
   contentStatus: "audit-in-progress" | "approved";
   sourcePolicy: string;
+  auditDate?: string;
   cards: KoineCard[];
 }

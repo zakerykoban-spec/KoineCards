@@ -10,6 +10,10 @@ const ids = new Set();
 let rows = 0;
 let unresolved = 0;
 let decisions = 0;
+let approved = 0;
+let corrected = 0;
+const perspectives = new Set(["self", "addressed", "neutral"]);
+const personNumbers = new Set(["1sg", "1pl", "2sg", "2pl", "none"]);
 
 if (document.schemaVersion !== 2) errors.push("schemaVersion must be 2");
 if (document.cards?.length !== 13) errors.push(`expected 13 cards, found ${document.cards?.length ?? 0}`);
@@ -35,11 +39,26 @@ for (const card of document.cards ?? []) {
       if (!row.reviewStatus) errors.push(`${row.id} has no reviewStatus`);
       if (row.reviewStatus === "unreviewed") unresolved += 1;
       if (row.reviewStatus === "needs-decision") decisions += 1;
+      if (row.reviewStatus === "approved") approved += 1;
+      if (row.reviewStatus === "corrected") corrected += 1;
+      if (row.reviewStatus === "corrected" && !row.auditNote) errors.push(`${row.id} is corrected without an auditNote`);
+      if (row.reviewStatus === "needs-decision" && row.reviewFlags.length === 0) errors.push(`${row.id} needs a decision but has no review flag`);
       inspectString(row.text, `${row.id}.text`);
       for (const [index, variant] of (row.variants ?? []).entries()) {
         inspectString(variant, `${row.id}.variants[${index}]`);
       }
       if (row.kind === "pair" && row.variants.length < 2) errors.push(`${row.id} is an incomplete pair`);
+      if (row.kind === "pair" && row.variantGrammar?.length !== row.variants.length) {
+        errors.push(`${row.id} does not have one grammar cue per variant`);
+      }
+      for (const [index, cue] of (row.variantGrammar ?? []).entries()) {
+        if (!perspectives.has(cue.perspective)) errors.push(`${row.id}.variantGrammar[${index}] has an invalid perspective`);
+        if (!personNumbers.has(cue.personNumber)) errors.push(`${row.id}.variantGrammar[${index}] has an invalid personNumber`);
+      }
+      if (row.grammar) {
+        if (!perspectives.has(row.grammar.perspective)) errors.push(`${row.id}.grammar has an invalid perspective`);
+        if (!personNumbers.has(row.grammar.personNumber)) errors.push(`${row.id}.grammar has an invalid personNumber`);
+      }
       if (row.variants?.length > 2 && row.reviewStatus !== "needs-decision") {
         errors.push(`${row.id} has more than two variants without needs-decision status`);
       }
@@ -52,4 +71,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`Content validation passed: ${document.cards.length} cards, ${rows} rows, ${unresolved} unreviewed, ${decisions} flagged.`);
+console.log(`Content validation passed: ${document.cards.length} cards, ${rows} rows, ${approved} approved, ${corrected} corrected, ${unresolved} unreviewed, ${decisions} flagged.`);

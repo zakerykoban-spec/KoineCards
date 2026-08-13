@@ -1,45 +1,75 @@
 # Greek Content Audit
 
-## Current gate
+## V2 audit result
 
-The V2 runtime contains all 13 legacy cards as structured content:
+The structured V2 corpus contains all 13 legacy cards and 592 learning rows. The first complete editorial pass is finished:
 
-- 592 learning rows
-- 571 rows marked `unreviewed`
-- 21 rows automatically marked `needs-decision`
-- zero rows marked `approved` or `corrected`
+- 465 rows reviewed and retained (`approved`)
+- 125 rows changed with an explicit `auditNote` (`corrected`)
+- 2 interpretive rows still awaiting Zak’s decision (`needs-decision`)
+- 0 unreviewed rows
 
-No migrated Greek was silently rewritten during the foundation pass.
+Every slash variant now has explicit `perspective` and `personNumber` metadata. The UI no longer assumes that every slash means “I / you.” It can distinguish:
 
-## Review states
+- first-person singular self narration (`1sg`)
+- first-person plural self narration (`1pl`)
+- second-person singular address (`2sg`)
+- second-person plural address (`2pl`)
+- neutral alternatives that are not speaker forms
 
-- `unreviewed`: preserved from V1 and not yet adjudicated
-- `needs-decision`: a known linguistic or structural problem requires an explicit decision
-- `approved`: reviewed and retained unchanged
-- `corrected`: reviewed and changed with the reason recorded
+## Editorial policy used
 
-## Initial automatic flags
+1. Prefer clearly attested GNT, LXX, early Christian, and early Imperial Koine.
+2. Use broader ancient Greek, including Hippocratic/medical writers, where the everyday domain requires it.
+3. Keep defensible ancient circumlocutions where modern concepts lack an ancient one-word equivalent.
+4. Retain the dagger (`†`) for intentional modern extensions or modern technical senses.
+5. Treat present/aorist imperative choice as aspectual. A present command is retained when the card functions as ongoing coaching; an aorist is retained for bounded actions.
+6. Do not silently adjudicate genuinely interpretive speaker/context questions.
 
-The migration flags repeated instances of:
+## Major correction groups
 
-- article/adjective agreement problems
-- suspect accentuation
-- uncontracted verb forms
-- voice, person, or form mismatches
-- malformed slash-pairs
-- known meaning problems
+The pass corrected more than typography. Representative groups include:
 
-Automatic flags are triage aids, not proof that unflagged Greek is correct.
+- morphology and accent: `νίπτε`, `ἀνάπνει`, `πνεῖ`, `ὤθει`, `ἐπίδει`, `ἰάου`
+- voice/person mismatches: `ἀνίσταμαι / ἀνίστασο`, middle commands such as `βουλεύου`, reciprocal caregiver/baby objects
+- agreement: `ἀμφοτέραις χερσίν`, plural `τὰ σκέλη ἐργάζονται`
+- semantic calques: `πυρήν` (“fruit pit/kernel”) replaced by `τὸ μέσον τοῦ σώματος`; “listen to the body” recast as `προσέχω τῷ σώματι`
+- natural actions: “open/close the water” recast as `ἀφίημι / παύω τὸ ὕδωρ`
+- attested everyday/technical language: `ἀφοδεύω`, `λέντιον`, `ἱμάντας`, Hippocratic `ἐπιδῶ / ἐπίδει`
+- malformed legacy slash rows and duplicated commands converted to their actual structure
+- English exercise glosses removed from Greek learning rows; marked technical labels retained where necessary
 
-## Editorial policy proposed for the correction pass
+The deterministic editorial script is `scripts/apply-greek-audit.mjs`. It asserts the expected V1 source form before applying each correction, so a later content migration cannot silently overwrite or double-apply the audit.
 
-1. Prefer clearly attested GNT, LXX, and early Imperial Koine.
-2. Use broader ancient Greek, including Philo and medical writers, when appropriate.
-3. Mark transparent later adaptations when an ancient everyday equivalent is unavailable.
-4. Use modern borrowing only when a useful ancient circumlocution would be misleading or cumbersome.
-5. Treat present/aorist imperative choice as an aspect decision, not a mechanical tense conversion.
-6. Do not force command, narration, dialogue, singular, and plural rows into a false first-person/second-person pair.
+## Reference spot-checks
 
-## UI Greek introduced in V2
+The pass used primary texts and morphology/lexicon references selectively for high-risk forms rather than treating the legacy corpus as authoritative. Representative checks include:
 
-The small amount of new Greek interface copy must be reviewed alongside the cards before release. It currently includes the brand line, back label, continue label, content-review seal, and page motto.
+- Dickinson College’s *Ancient Greek for Everyone* imperative tables for contracted and irregular command morphology: <https://dcc.dickinson.edu/grammar/age/introduction-imperative>
+- Hippocrates, *De fistulis* for medical `ἐπίδει` (“bind/bandage it”): <https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0627.tlg030.1st1K-grc1:1-5/>
+- *Acts of Paul and Thecla* 24 for early Christian Koine `πάρεσο αὐτῇ`: <https://sites.google.com/site/literaltranslationofthebible/acts-of-paul-thecla>
+- GNT `ἀφεδρών` in Matthew 15:17 and Mark 7:19, and GNT `λέντιον` in John 13:4–5
+- LSJ/Perseus forms and senses for specialized ancient vocabulary such as `ἀφοδεύω`, `ἱμάς`, `ἐπίδεσμος`, and `σαίρω`
+
+## Remaining decisions
+
+### 1. `001-wake-sleep-r033` — `σύ μένε`
+
+The surrounding prayer/bedtime context does not make the speaker certain. It could mean:
+
+- an address to God: “you remain,” or
+- coaching oneself as an addressee: “you, remain/stay.”
+
+The intended speaker should be chosen before release.
+
+### 2. `011-gym-day-3-r015` — `ἵσταμαι / ἵστασο`
+
+“I stand / stand” does not describe the normal setup for a barbell hip thrust. The correct wording depends on the user’s actual setup: seated against a bench, lying/supine, or a general “take your position” cue. This should not be guessed.
+
+## Marked modern extensions
+
+The dagger remains visible for deliberately adapted domains, including coffee/tea, supplements, shampoo, dishwasher use, contemporary workout programming, gloves, and infant-care objects. A dagger does not necessarily mean the Greek morphology is uncertain; it means the ancient word or construction is being extended to a modern object or technical sense.
+
+## UI Greek
+
+The V2 interface Greek was reviewed alongside the cards. The back label `ὀπίσω`, continue label `ἀνάγνωθι πάλιν`, and motto `ὁ βίος ἐν λόγοις` are retained. The audit seal now distinguishes completed cards (`δεδοκίμασται`, “has been examined/approved”) from cards with an open decision (`κρίνεται`, “is being considered”). These are interface phrases, not part of the 592-row learning corpus.

@@ -14,10 +14,31 @@ describe("canonical Koine Cards content", () => {
     ]);
   });
 
-  it("keeps every migrated row explicitly under review", () => {
+  it("records an explicit result for every audited row", () => {
     const rows = cards.flatMap((card) => card.sections.flatMap((section) => section.rows));
-    expect(rows.length).toBeGreaterThan(400);
-    expect(rows.every((row) => ["unreviewed", "needs-decision"].includes(row.reviewStatus))).toBe(true);
+    expect(rows).toHaveLength(592);
+    expect(rows.filter((row) => row.reviewStatus === "approved")).toHaveLength(465);
+    expect(rows.filter((row) => row.reviewStatus === "corrected")).toHaveLength(125);
+    expect(rows.filter((row) => row.reviewStatus === "needs-decision")).toHaveLength(2);
+    expect(rows.some((row) => row.reviewStatus === "unreviewed")).toBe(false);
+  });
+
+  it("classifies every slash variant by actual speaker grammar", () => {
+    const pairs = cards.flatMap((card) => card.sections.flatMap((section) => section.rows)).filter((row) => row.kind === "pair");
+    expect(pairs.every((row) => row.variantGrammar.length === row.variants.length)).toBe(true);
+    expect(pairs.some((row) => row.variantGrammar.some((cue) => cue.personNumber === "2pl"))).toBe(true);
+    expect(pairs.every((row) => new Set(row.variants).size === row.variants.length)).toBe(true);
+  });
+
+  it("contains the adjudicated high-risk corrections", () => {
+    const serialized = JSON.stringify(cards);
+    expect(serialized).toContain("ἀφοδεύω");
+    expect(serialized).toContain("ἀνάπνει");
+    expect(serialized).toContain("ἀμφοτέραις χερσίν");
+    expect(serialized).toContain("τὸ μέσον τοῦ σώματος");
+    expect(serialized).not.toContain("νῖπτε");
+    expect(serialized).not.toContain("ὁ πυρήν");
+    expect(serialized).not.toContain("ἀμφοτέροις χερσίν");
   });
 
   it("does not render legacy metadata as learning content", () => {
