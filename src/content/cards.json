@@ -1,0 +1,1004 @@
+{
+  "schemaVersion": 2,
+  "contentStatus": "audit-in-progress",
+  "sourcePolicy": "Legacy Greek is preserved verbatim until each row is explicitly approved or corrected.",
+  "cards": [
+    {
+      "id": "001-wake-sleep",
+      "legacyFile": "001_wake_sleep_DRAFT_v0.txt",
+      "titleGreek": "ἜΓΕΡΣΙΣ / ΚΑΤΑΚΛΙΣΙΣ",
+      "titleEnglish": "Wake / Sleep — Bedroom",
+      "domain": "Οἶκος",
+      "status": "DRAFT v0",
+      "date": "2026-01-30",
+      "iconKey": "sleep",
+      "contentStatus": "audit-in-progress",
+      "sections": [
+        {
+          "id": "001-wake-sleep-main",
+          "title": "",
+          "iconKey": "sleep",
+          "rows": [
+            {
+              "id": "001-wake-sleep-r001",
+              "iconKey": "object",
+              "legacyEmoji": "",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "note",
+              "text": "Bedroom — Wake & End of Day"
+            }
+          ]
+        },
+        {
+          "id": "001-wake-sleep-s02",
+          "title": "ΠΡΩΪ — ἜΓΕΡΣΙΣ",
+          "iconKey": "time",
+          "rows": [
+            {
+              "id": "001-wake-sleep-r002",
+              "iconKey": "sleep",
+              "legacyEmoji": "🛌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κεῖμαι ἐπὶ τῆς κλίνης",
+                "κεῖσο ἐπὶ τῆς κλίνης"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r003",
+              "iconKey": "object",
+              "legacyEmoji": "☀️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "φῶς ἐστιν"
+            },
+            {
+              "id": "001-wake-sleep-r004",
+              "iconKey": "time",
+              "legacyEmoji": "🌅",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ὁ ἥλιος ἀνατέλλει"
+            },
+            {
+              "id": "001-wake-sleep-r005",
+              "iconKey": "object",
+              "legacyEmoji": "🌤️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ὁ ἥλιος ὑψηλός ἐστιν"
+            },
+            {
+              "id": "001-wake-sleep-r006",
+              "iconKey": "time",
+              "legacyEmoji": "⏱️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "νῦν"
+            },
+            {
+              "id": "001-wake-sleep-r007",
+              "iconKey": "direction",
+              "legacyEmoji": "⬆️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἐγείρομαι",
+                "ἐγείρου"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r008",
+              "iconKey": "sleep",
+              "legacyEmoji": "🛌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἔτι κεῖμαι",
+                "μένε ὀλίγον"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r009",
+              "iconKey": "person",
+              "legacyEmoji": "🧍",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἵσταμαι",
+                "ἵστασο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r010",
+              "iconKey": "object",
+              "legacyEmoji": "🌬️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀναπνέω ἡσύχως",
+                "πνέε ἡσύχως"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r011",
+              "iconKey": "object",
+              "legacyEmoji": "😮‍💨",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κοπιῶ"
+            },
+            {
+              "id": "001-wake-sleep-r012",
+              "iconKey": "weight",
+              "legacyEmoji": "⚖️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "τὸ σῶμα βαρύ ἐστιν"
+            },
+            {
+              "id": "001-wake-sleep-r013",
+              "iconKey": "object",
+              "legacyEmoji": "👉",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "τοῦτο νῦν"
+            },
+            {
+              "id": "001-wake-sleep-r014",
+              "iconKey": "person",
+              "legacyEmoji": "🙋",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἐγώ εἰμι"
+            },
+            {
+              "id": "001-wake-sleep-r015",
+              "iconKey": "complete",
+              "legacyEmoji": "👌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἱκανόν"
+            },
+            {
+              "id": "001-wake-sleep-r016",
+              "iconKey": "prayer",
+              "legacyEmoji": "🙏",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ΠΡΟΣΕΥΧΗ — ΠΡᾶΞΙΣ"
+            },
+            {
+              "id": "001-wake-sleep-r017",
+              "iconKey": "person",
+              "legacyEmoji": "🧍",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἵσταμαι",
+                "ἵστασο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r018",
+              "iconKey": "object",
+              "legacyEmoji": "🤫",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "σιωπῶ",
+                "σιώπα"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r019",
+              "iconKey": "prayer",
+              "legacyEmoji": "🙏",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "προσεύχομαι",
+                "προσεύχου"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r020",
+              "iconKey": "light",
+              "legacyEmoji": "✨",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "εὐχαριστῶ τῷ θεῷ",
+                "εὐχαρίστει τῷ θεῷ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r021",
+              "iconKey": "hand",
+              "legacyEmoji": "🤲",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "παραδίδωμι ἐμαυτόν",
+                "παράδος σεαυτόν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r022",
+              "iconKey": "peace",
+              "legacyEmoji": "🕊️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "εἰρήνη ἔστω"
+            }
+          ]
+        },
+        {
+          "id": "001-wake-sleep-s03",
+          "title": "ἙΣΠΕΡΑ — ΚΑΤΑΚΛΙΣΙΣ",
+          "iconKey": "time",
+          "rows": [
+            {
+              "id": "001-wake-sleep-r023",
+              "iconKey": "object",
+              "legacyEmoji": "🌆",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἑσπέρα ἐστίν"
+            },
+            {
+              "id": "001-wake-sleep-r024",
+              "iconKey": "object",
+              "legacyEmoji": "🌑",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "σκότος ἐστίν"
+            },
+            {
+              "id": "001-wake-sleep-r025",
+              "iconKey": "object",
+              "legacyEmoji": "🌇",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ὁ ἥλιος δύει"
+            },
+            {
+              "id": "001-wake-sleep-r026",
+              "iconKey": "time",
+              "legacyEmoji": "🌙",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἡ σελήνη φαίνεται"
+            },
+            {
+              "id": "001-wake-sleep-r027",
+              "iconKey": "light",
+              "legacyEmoji": "✨",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "οἱ ἀστέρες φαίνονται"
+            },
+            {
+              "id": "001-wake-sleep-r028",
+              "iconKey": "object",
+              "legacyEmoji": "😮‍💨",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "κοπιῶ"
+            },
+            {
+              "id": "001-wake-sleep-r029",
+              "iconKey": "sleep",
+              "legacyEmoji": "🛏️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κατακλίνομαι ἐπὶ τὴν κλίνην",
+                "κατάκλινε ἐπὶ τὴν κλίνην"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r030",
+              "iconKey": "sleep",
+              "legacyEmoji": "🛌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κεῖμαι",
+                "κεῖσο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r031",
+              "iconKey": "see",
+              "legacyEmoji": "👀",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "τὰ ὄμματα κλείω",
+                "κλεῖε τὰ ὄμματα"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r032",
+              "iconKey": "sleep",
+              "legacyEmoji": "😴",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀναπαύομαι",
+                "ἀναπαύου"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "001-wake-sleep-r033",
+              "iconKey": "object",
+              "legacyEmoji": "🫶",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "σύ μένε"
+            },
+            {
+              "id": "001-wake-sleep-r034",
+              "iconKey": "object",
+              "legacyEmoji": "⏹️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "νῦν παῦε"
+            }
+          ]
+        },
+        {
+          "id": "001-wake-sleep-s04",
+          "title": "ΤΕΛΟΣ",
+          "iconKey": "object",
+          "rows": [
+            {
+              "id": "001-wake-sleep-r035",
+              "iconKey": "complete",
+              "legacyEmoji": "🏁",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "τετέλεσται"
+            },
+            {
+              "id": "001-wake-sleep-r036",
+              "iconKey": "peace",
+              "legacyEmoji": "🕊️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "εἰρήνη"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "002-aphedron",
+      "legacyFile": "002_aphedron_DRAFT_v0.txt",
+      "titleGreek": "ἈΦΕΔΡΩΝ",
+      "titleEnglish": "Bathroom / Relief",
+      "domain": "Οἶκος",
+      "status": "DRAFT v0",
+      "date": "2026-01-30",
+      "iconKey": "object",
+      "contentStatus": "audit-in-progress",
+      "sections": [
+        {
+          "id": "002-aphedron-main",
+          "title": "",
+          "iconKey": "object",
+          "rows": [
+            {
+              "id": "002-aphedron-r001",
+              "iconKey": "door",
+              "legacyEmoji": "🚪",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "εἰσέρχομαι εἰς τὸν ἀφεδρῶνα",
+                "εἴσελθε εἰς τὸν ἀφεδρῶνα"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r002",
+              "iconKey": "object",
+              "legacyEmoji": "🔒",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κλείω τὴν θύραν",
+                "κλεῖε τὴν θύραν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r003",
+              "iconKey": "person",
+              "legacyEmoji": "🧍",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἵσταμαι",
+                "ἵστασο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r004",
+              "iconKey": "rest",
+              "legacyEmoji": "🪑",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "κάθημαι",
+                "κάθησο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r005",
+              "iconKey": "rest",
+              "legacyEmoji": "⏳",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "μένω ὀλίγον",
+                "μένε ὀλίγον"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r006",
+              "iconKey": "object",
+              "legacyEmoji": "🤫",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ἡσύχως"
+            },
+            {
+              "id": "002-aphedron-r007",
+              "iconKey": "complete",
+              "legacyEmoji": "✅",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀπολύομαι",
+                "ἀπόλυου"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r008",
+              "iconKey": "complete",
+              "legacyEmoji": "🏁",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "τετέλεσται"
+            },
+            {
+              "id": "002-aphedron-r009",
+              "iconKey": "clean",
+              "legacyEmoji": "🧻",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω τὸ χαρτίον",
+                "λάμβανε τὸ χαρτίον"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r010",
+              "iconKey": "hand",
+              "legacyEmoji": "✋",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "χρῶμαι τῷ χαρτίῳ",
+                "χρῶ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r011",
+              "iconKey": "clean",
+              "legacyEmoji": "🚿",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "νίπτομαι",
+                "νίπτου"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r012",
+              "iconKey": "clean",
+              "legacyEmoji": "🧼",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καθαρίζω τὰς χεῖρας",
+                "καθάριζε τὰς χεῖρας"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r013",
+              "iconKey": "clean",
+              "legacyEmoji": "🧻",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καταμάσσω τὰς χεῖρας τῷ λινδίῳ",
+                "καταμάσσε τὰς χεῖρας τῷ λινδίῳ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r014",
+              "iconKey": "object",
+              "legacyEmoji": "🌬️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ξηραίνω τὰς χεῖρας",
+                "ξήραινε τὰς χεῖρας"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r015",
+              "iconKey": "light",
+              "legacyEmoji": "✨",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "καθαρός εἰμι",
+                "καθαρός εἶ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r016",
+              "iconKey": "complete",
+              "legacyEmoji": "👌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "καλῶς ἔχει"
+            },
+            {
+              "id": "002-aphedron-r017",
+              "iconKey": "door",
+              "legacyEmoji": "🚪",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἀνοίγω τὴν θύραν",
+                "ἄνοιγε τὴν θύραν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "002-aphedron-r018",
+              "iconKey": "direction",
+              "legacyEmoji": "➡️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἐξέρχομαι ἐκ τοῦ ἀφεδρῶνος",
+                "ἔξελθε ἐκ τοῦ ἀφεδρῶνος"
+              ],
+              "perspective": "unresolved"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "003-food-drink",
+      "legacyFile": "003_food_drink_DRAFT_v0.txt",
+      "titleGreek": "ΤΡΟΦΗ & ΠΟΤΟΝ",
+      "titleEnglish": "Food & Drink — Prep & Consumption",
+      "domain": "Οἶκος",
+      "status": "DRAFT v0",
+      "date": "2026-01-30",
+      "iconKey": "food",
+      "contentStatus": "audit-in-progress",
+      "sections": [
+        {
+          "id": "003-food-drink-main",
+          "title": "",
+          "iconKey": "food",
+          "rows": [
+            {
+              "id": "003-food-drink-r001",
+              "iconKey": "movement",
+              "legacyEmoji": "🚶",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "ΕἴΣΟΔΟΣ"
+            },
+            {
+              "id": "003-food-drink-r002",
+              "iconKey": "movement",
+              "legacyEmoji": "🚶",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "εἰσέρχομαι εἰς τὸν τόπον τῆς τροφῆς",
+                "εἴσελθε εἰς τὸν τόπον τῆς τροφῆς"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r003",
+              "iconKey": "person",
+              "legacyEmoji": "🧍",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ἵσταμαι",
+                "ἵστασο"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r004",
+              "iconKey": "time",
+              "legacyEmoji": "⏱️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "νῦν"
+            },
+            {
+              "id": "003-food-drink-r005",
+              "iconKey": "think",
+              "legacyEmoji": "🤔",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "βουλεύομαι",
+                "βούλευε"
+              ],
+              "perspective": "unresolved"
+            }
+          ]
+        },
+        {
+          "id": "003-food-drink-s02",
+          "title": "ὝΔΩΡ",
+          "iconKey": "water",
+          "rows": [
+            {
+              "id": "003-food-drink-r006",
+              "iconKey": "water",
+              "legacyEmoji": "🚰",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω τὴν ὑδρίαν",
+                "λάμβανε τὴν ὑδρίαν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r007",
+              "iconKey": "water",
+              "legacyEmoji": "🚰",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "πληρῶ τὴν ὑδρίαν",
+                "πλήρου τὴν ὑδρίαν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r008",
+              "iconKey": "object",
+              "legacyEmoji": "🫗",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "φέρω τὴν ὑδρίαν",
+                "φέρε τὴν ὑδρίαν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r009",
+              "iconKey": "drink",
+              "legacyEmoji": "🥛",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω τὸ ποτήριον",
+                "λάμβανε τὸ ποτήριον"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r010",
+              "iconKey": "object",
+              "legacyEmoji": "🔥",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "θερμαίνω τὸ ὕδωρ",
+                "θέρμαινε τὸ ὕδωρ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r011",
+              "iconKey": "drink",
+              "legacyEmoji": "🥤",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "πίνω",
+                "πῖνε"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r012",
+              "iconKey": "complete",
+              "legacyEmoji": "👌",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "phrase",
+              "text": "καλῶς ἔχει"
+            }
+          ]
+        },
+        {
+          "id": "003-food-drink-s03",
+          "title": "ΚΑΦΕΣ / ΤΣΑΪ",
+          "iconKey": "drink",
+          "rows": [
+            {
+              "id": "003-food-drink-r013",
+              "iconKey": "drink",
+              "legacyEmoji": "☕️",
+              "modernTerm": true,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω καφέ†",
+                "λάμβανε καφέ†"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r014",
+              "iconKey": "object",
+              "legacyEmoji": "🔥",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "θερμαίνω τὸ ὕδωρ",
+                "θέρμαινε τὸ ὕδωρ"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r015",
+              "iconKey": "object",
+              "legacyEmoji": "⚙️",
+              "modernTerm": true,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "ποιῶ καφέ†",
+                "ποίει καφέ†"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r016",
+              "iconKey": "drink",
+              "legacyEmoji": "🍵",
+              "modernTerm": true,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω τσάϊ†",
+                "λάμβανε τσάϊ†"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r017",
+              "iconKey": "drink",
+              "legacyEmoji": "🥤",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "πίνω",
+                "πῖνε"
+              ],
+              "perspective": "unresolved"
+            }
+          ]
+        },
+        {
+          "id": "003-food-drink-s04",
+          "title": "ΤΡΟΦΗ — ΓΕΝΙΚΑ",
+          "iconKey": "food",
+          "rows": [
+            {
+              "id": "003-food-drink-r018",
+              "iconKey": "food",
+              "legacyEmoji": "🍽️",
+              "modernTerm": false,
+              "reviewStatus": "unreviewed",
+              "reviewFlags": [],
+              "kind": "pair",
+              "variants": [
+                "λαμβάνω τὴν τροφήν",
+                "λάμβανε τὴν τροφήν"
+              ],
+              "perspective": "unresolved"
+            },
+            {
+              "id": "003-food-drink-r019",
+              "iconKey": "object",
+              "legacyEmoji": "✂️",
+              "mod
