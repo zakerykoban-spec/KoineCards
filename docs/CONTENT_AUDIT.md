@@ -2,11 +2,11 @@
 
 ## V2 audit result
 
-The structured V2 corpus contains all 13 legacy cards and 592 learning rows. The first complete editorial pass is finished:
+The structured V2 corpus now contains 11 cards and 474 learning rows. The first complete editorial pass and the focused gym-content consolidation are finished:
 
-- 465 rows reviewed and retained (`approved`)
-- 125 rows changed with an explicit `auditNote` (`corrected`)
-- 2 interpretive rows still awaiting Zak’s decision (`needs-decision`)
+- 391 rows reviewed and retained (`approved`)
+- 83 rows changed with an explicit `auditNote` (`corrected`)
+- 0 interpretive rows awaiting a decision (`needs-decision`)
 - 0 unreviewed rows
 
 Every slash variant now has explicit `perspective` and `personNumber` metadata. The UI no longer assumes that every slash means “I / you.” It can distinguish:
@@ -39,7 +39,7 @@ The pass corrected more than typography. Representative groups include:
 - malformed legacy slash rows and duplicated commands converted to their actual structure
 - English exercise glosses removed from Greek learning rows; marked technical labels retained where necessary
 
-The deterministic editorial script is `scripts/apply-greek-audit.mjs`. It asserts the expected V1 source form before applying each correction, so a later content migration cannot silently overwrite or double-apply the audit.
+The canonical audit notes live with their rows in `src/content/cards.json`. The audit script `scripts/apply-greek-audit.mjs` now confirms that every canonical row has a final review state and synchronizes the document-level status; it refuses to complete while any row remains unreviewed or flagged.
 
 ## Reference spot-checks
 
@@ -50,21 +50,32 @@ The pass used primary texts and morphology/lexicon references selectively for hi
 - *Acts of Paul and Thecla* 24 for early Christian Koine `πάρεσο αὐτῇ`: <https://sites.google.com/site/literaltranslationofthebible/acts-of-paul-thecla>
 - GNT `ἀφεδρών` in Matthew 15:17 and Mark 7:19, and GNT `λέντιον` in John 13:4–5
 - LSJ/Perseus forms and senses for specialized ancient vocabulary such as `ἀφοδεύω`, `ἱμάς`, `ἐπίδεσμος`, and `σαίρω`
+- GNT `ἀριθμέω` (Matthew 10:30; Luke 12:7) and attested imperative `ἀρίθμει` for “count”; `σειρά†` remains daggered because “workout set” is an intentional modern technical extension
+- Perseus/LSJ `ὕπτιος` (“on one’s back”) together with common `κεῖμαι` (“lie, be laid”) for the floor-based hip-thrust position
 
-## Remaining decisions
+## Resolved decisions
 
 ### 1. `001-wake-sleep-r033` — `σύ μένε`
 
-The surrounding prayer/bedtime context does not make the speaker certain. It could mean:
+Zak confirmed that this line was generated filler rather than intended content. It has been removed from the bedtime card.
 
-- an address to God: “you remain,” or
-- coaching oneself as an addressee: “you, remain/stay.”
+### 2. Hip-thrust setup — formerly `011-gym-day-3-r015`
 
-The intended speaker should be chosen before release.
+Zak specified a floor-based, supine setup. The consolidated exercise card therefore uses `κεῖμαι ὕπτιος ἐπὶ τοῦ ἐδάφους / κεῖσο ὕπτιος ἐπὶ τοῦ ἐδάφους` (“I lie / lie on your back on the floor”).
 
-### 2. `011-gym-day-3-r015` — `ἵσταμαι / ἵστασο`
+## Gym-card consolidation
 
-“I stand / stand” does not describe the normal setup for a barbell hip thrust. The correct wording depends on the user’s actual setup: seated against a bench, lying/supine, or a general “take your position” cue. This should not be guessed.
+The three obsolete workout-day cards were replaced by one reusable card organized by body part. The general gym-language card remains separate. Repeated intention, setup, rest, accessory, and cooldown blocks were removed, while the major movements were retained under:
+
+- sets and weights
+- legs and glutes
+- chest and shoulders
+- back
+- arms and wrists
+- trunk
+- loaded carries
+
+The new tracking language includes counting sets and repetitions, recording weights, adding and removing weight, and resting between sets. Four sentences deliberately expose `πρώτη σειρά†` across the nominative, genitive, dative, and accusative. The old card IDs remain runtime aliases to the consolidated card so existing iPhone history and saved links do not dead-end.
 
 ## Marked modern extensions
 
@@ -72,4 +83,4 @@ The dagger remains visible for deliberately adapted domains, including coffee/te
 
 ## UI Greek
 
-The V2 interface Greek was reviewed alongside the cards. The back label `ὀπίσω`, continue label `ἀνάγνωθι πάλιν`, and motto `ὁ βίος ἐν λόγοις` are retained. The audit seal now distinguishes completed cards (`δεδοκίμασται`, “has been examined/approved”) from cards with an open decision (`κρίνεται`, “is being considered”). These are interface phrases, not part of the 592-row learning corpus.
+The V2 interface Greek was reviewed alongside the cards. The back label `ὀπίσω`, continue label `ἀνάγνωθι πάλιν`, and motto `ὁ βίος ἐν λόγοις` are retained. The audit seal distinguishes completed cards (`δεδοκίμασται`, “has been examined/approved”) from any future card with an open decision (`κρίνεται`, “is being considered”). These are interface phrases, not part of the 474-row learning corpus.
