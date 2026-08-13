@@ -21,6 +21,8 @@ if (document.cards?.length !== 13) errors.push(`expected 13 cards, found ${docum
 function inspectString(value, label) {
   if (typeof value !== "string") return;
   if (value !== value.normalize("NFC")) errors.push(`${label} is not NFC-normalized`);
+  if (/(?:^|\s)\p{M}/u.test(value)) errors.push(`${label} contains a detached combining mark`);
+  if (value !== value.trim()) errors.push(`${label} contains leading or trailing whitespace`);
   if (/^(CARD:|DOMAIN:|STATUS:|DATE:|--- CARD TEXT BELOW ---)/u.test(value)) {
     errors.push(`${label} contains legacy scaffold text`);
   }

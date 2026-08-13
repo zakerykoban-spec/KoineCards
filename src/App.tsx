@@ -105,7 +105,7 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
           <h1 lang="grc">{card.titleGreek}</h1>
           <p>{card.titleEnglish}</p>
         </div>
-        <span className="auditSeal" title={card.contentStatus === "approved" ? "Greek audit complete" : "Greek decision pending"}>
+        <span className="auditSeal" lang="grc" title={card.contentStatus === "approved" ? "Greek audit complete" : "Greek decision pending"}>
           {card.contentStatus === "approved" ? "δεδοκίμασται" : "κρίνεται"}
         </span>
       </header>
@@ -171,9 +171,9 @@ export function App() {
       <header className="topbar">
         <button aria-label="Koine Cards home" className="brand" onClick={() => navigate({ view: "domains" })} type="button">
           <PixelIcon icon="object" size={24} />
-          <span><b>ΚΟΙΝΗ</b><small>CARDS</small></span>
+          <span><b lang="grc">ΚΟΙΝΗ</b><small>CARDS</small></span>
         </button>
-        {route.view !== "domains" && <button className="backButton" onClick={goBack} type="button"><span aria-hidden="true">‹</span> ὀπίσω</button>}
+        {route.view !== "domains" && <button className="backButton" lang="grc" onClick={goBack} type="button"><span aria-hidden="true">‹</span> ὀπίσω</button>}
       </header>
 
       <main className="mainContent">

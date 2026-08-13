@@ -41,6 +41,20 @@ describe("canonical Koine Cards content", () => {
     expect(serialized).not.toContain("ἀμφοτέροις χερσίν");
   });
 
+  it("keeps runtime Greek normalized without detached accents", () => {
+    const strings: string[] = [];
+    const collectStrings = (value: unknown): void => {
+      if (typeof value === "string") strings.push(value);
+      else if (Array.isArray(value)) value.forEach(collectStrings);
+      else if (value && typeof value === "object") Object.values(value).forEach(collectStrings);
+    };
+
+    collectStrings(cardDocument);
+    expect(strings.every((value) => value === value.normalize("NFC"))).toBe(true);
+    expect(strings.every((value) => !/(?:^|\s)\p{M}/u.test(value))).toBe(true);
+    expect(strings.some((value) => value.includes("εἰς τὸν ἀφεδρῶνα"))).toBe(true);
+  });
+
   it("does not render legacy metadata as learning content", () => {
     const serialized = JSON.stringify(cards);
     expect(serialized).not.toContain("--- CARD TEXT BELOW ---");
