@@ -17,6 +17,7 @@
   --terracotta-dark: #753322;
   --aegean: #2d7180;
   --aegean-dark: #20505a;
+  --addressed-wash: rgba(45, 113, 128, .075);
   --olive: #66713c;
   --greek-serif: "Koine Noto Serif", "Palatino Linotype", Palatino, "Times New Roman", serif;
 }
@@ -157,6 +158,24 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .continueCard b { overflow: hidden; font-family: var(--greek-serif); font-size: 18px; text-overflow: ellipsis; white-space: nowrap; }
 .continueCard > span:last-child { color: var(--terracotta); font-size: 28px; }
 
+.directorySectionHeading {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 12px;
+  padding: 2px 0 8px;
+  color: var(--parchment-light);
+  border-bottom: 1px solid rgba(214, 179, 106, .38);
+}
+.directorySectionHeading .eyebrow { margin: 0; }
+.directorySectionHeading h2 {
+  margin: 0;
+  font-family: var(--greek-serif);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+}
+
 .domainGrid,
 .cardGrid { display: grid; gap: 13px; }
 .domainGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -212,25 +231,11 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .readerHero > div { min-width: 0; }
 .readerHero h1 {
   margin: 0;
-  padding-right: 58px;
   font-family: var(--greek-serif);
   font-size: clamp(25px, 6vw, 36px);
   line-height: 1.1;
 }
 .readerHero p:last-child { margin: 4px 0 0; color: var(--ink-soft); font-size: 13px; }
-
-.auditSeal {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  padding: 4px 6px;
-  color: var(--terracotta-dark);
-  border: 1px solid var(--terracotta);
-  font-family: var(--greek-serif);
-  font-size: 10px;
-  letter-spacing: .06em;
-  transform: rotate(2deg);
-}
 
 .perspectiveKey {
   display: flex;
@@ -271,8 +276,8 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   letter-spacing: .04em;
 }
 .phraseStack { display: grid; min-width: 0; gap: 9px; padding-bottom: 15px; }
-.phraseRow { display: grid; min-width: 0; grid-template-columns: 32px minmax(0, 1fr); gap: 8px; align-items: stretch; }
-.phraseRow__icon { display: flex; justify-content: center; padding-top: 8px; }
+.phraseRow { display: grid; min-width: 0; grid-template-columns: 42px minmax(0, 1fr); gap: 8px; align-items: stretch; }
+.phraseRow__icon { display: flex; justify-content: center; padding-top: 5px; }
 
 .phrasePair {
   position: relative;
@@ -293,7 +298,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 }
 .phraseLane + .phraseLane { border-left: 1px solid #bca272; }
 .phraseLane--self { box-shadow: inset 4px 0 0 var(--terracotta); }
-.phraseLane--addressed { box-shadow: inset 4px 0 0 var(--aegean); }
+.phraseLane--addressed { background: var(--addressed-wash); box-shadow: inset 4px 0 0 var(--aegean); }
 .phraseLane--neutral { padding-left: 12px; box-shadow: inset 4px 0 0 var(--olive); }
 .speakerCue {
   position: absolute;
@@ -330,7 +335,7 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .singlePhrase--self,
 .singlePhrase--addressed { padding-left: 50px; }
 .singlePhrase--self { border-left-color: var(--terracotta); }
-.singlePhrase--addressed { border-left-color: var(--aegean); }
+.singlePhrase--addressed { background: var(--addressed-wash); border-left-color: var(--aegean); }
 .singlePhrase--note { color: var(--ink-soft); border-left-color: #9e8c69; font-family: inherit; font-size: 12px; }
 .reviewFlag {
   position: absolute;
@@ -415,10 +420,9 @@ button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .domainTile { min-height: 74px; }
   .reader { border-width: 2px; box-shadow: 4px 4px 0 #090705; }
   .readerHero { padding: 18px 14px; }
-  .readerHero h1 { padding-right: 45px; }
   .cardSection { padding: 17px 10px 4px; }
-  .phraseRow { grid-template-columns: 30px minmax(0, 1fr); gap: 5px; }
-  .phraseRow__icon { padding-top: 8px; }
+  .phraseRow { grid-template-columns: 42px minmax(0, 1fr); gap: 6px; }
+  .phraseRow__icon { padding-top: 5px; }
   .phrasePair { grid-template-columns: 1fr; }
   .phraseLane + .phraseLane { border-top: 1px solid #bca272; border-left: 0; }
   .phraseLane--addressed { box-shadow: inset 4px 0 0 var(--aegean); }

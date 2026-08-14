@@ -105,9 +105,6 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
           <h1 lang="grc">{card.titleGreek}</h1>
           <p>{card.titleEnglish}</p>
         </div>
-        <span className="auditSeal" lang="grc" title={card.contentStatus === "approved" ? "Greek audit complete" : "Greek decision pending"}>
-          {card.contentStatus === "approved" ? "δεδοκίμασται" : "κρίνεται"}
-        </span>
       </header>
 
       <div className="perspectiveKey" aria-label="Speaker perspective key">
@@ -118,7 +115,7 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
       {card.sections.map((section) => (
         <section className="cardSection" key={section.id}>
           {section.title && (
-            <h2><PixelIcon icon={section.iconKey} meaning={section.title} size={28} /><span lang="grc">{section.title}</span></h2>
+            <h2><PixelIcon icon={section.iconKey} meaning={section.title} size={32} /><span lang="grc">{section.title}</span></h2>
           )}
           <div className="phraseStack">
             {section.rows.map((row) => (
@@ -128,7 +125,7 @@ function CardReader({ card, onVisit }: { card: KoineCard; onVisit: (cardId: stri
                     icon={row.iconKey}
                     legacyEmoji={row.legacyEmoji}
                     meaning={row.kind === "pair" ? row.variants.join(" ") : row.text}
-                    size={28}
+                    size={36}
                   />
                 </span>
                 {row.kind === "pair" ? <Pair row={row} /> : <Phrase row={row} />}
@@ -199,6 +196,11 @@ export function App() {
                 <span aria-hidden="true">›</span>
               </button>
             )}
+
+            <header className="directorySectionHeading">
+              <p className="eyebrow">Card library</p>
+              <h2 lang="grc">τὰ θέματα</h2>
+            </header>
 
             <div className="domainGrid">
               {domains.map(({ domain, cards: domainCards }, index) => (
